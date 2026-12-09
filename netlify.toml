@@ -1,0 +1,18 @@
+# Site estático: não há build, publica-se a raiz do repositório.
+[build]
+  publish = "."
+  command = ""
+
+# Pedir aos motores de busca que não indexem o guia (destina-se apenas aos alunos).
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+# Garantir que os alunos recebem sempre a versão mais recente do guia.
+[[headers]]
+  for = "/index.html"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
