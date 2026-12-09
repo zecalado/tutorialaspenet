@@ -499,6 +499,7 @@ body.proj ol.passos>li{padding-right:14px}
     <li>Usa o botão <b>Copiar</b> nos blocos de código, mas <b>lê o código antes de colar</b>. As perguntas "Verifica" servem para confirmares que percebeste.</li>
     <li>Se algo correr mal, consulta o capítulo <a href="#erros">Erros comuns</a> antes de chamar o professor.</li>
   </ol>
+  <div class="nota"><b>Nomes a negrito vêm do ecrã do Visual Studio</b><p>O guia está escrito em português europeu, mas o Visual Studio 2026 só existe em português do Brasil. Por isso, os menus, janelas e mensagens aparecem <b>a negrito</b>, entre aspas ou em <code>código</code>, exatamente como os vês no ecrã: por exemplo <b>Gerenciador de Soluções</b>, <b>Exibir</b> ou <b>Arquivo</b>. Não é um erro do guia.</p></div>
   <div class="nota ok"><b>Tarefas práticas e pacotes de recuperação</b><p>A maioria dos capítulos termina com <b>tarefas práticas em três níveis</b> (base, intermédio e desafio), com critérios para verificares o teu trabalho. Faz pelo menos o nível 1; os outros são para ires mais longe. A partir do capítulo 4, há também um <b>pacote de recuperação</b> com os ficheiros desse ponto do tutorial, para quem se perdeu ou faltou a uma aula.</p></div>
   <div class="nota"><b>Atalhos</b><p><kbd>←</kbd> e <kbd>→</kbd> mudam de capítulo. <kbd>P</kbd> liga o modo projeção (letra grande, sem barra lateral), útil na aula.</p></div>
   <div class="nota aviso"><b>O progresso fica guardado só neste navegador.</b><p>Para continuar noutro computador, abre <b>O meu progresso</b> (no fim da lista de capítulos), gera o teu código e importa-o no outro computador. É o mesmo código que entregas ao professor. No modo de navegação anónima, o progresso perde-se ao fechar a janela.</p></div>
@@ -583,7 +584,7 @@ body.proj ol.passos>li{padding-right:14px}
   <div class="cp" data-cp="projeto">
     <div class="cphd"><span class="cpico" aria-hidden="true">✓</span><div><b>Ponto de verificação</b><span>Antes de passares às tarefas, confirma que tens isto.</span></div><span class="cpok">Confirmado</span></div>
     <div class="browser mini" aria-label="Exemplo do que deves ver no navegador"><div class="bar"><i></i><i></i><i></i><span class="url">https://localhost:7xxx/</span></div><div class="nav"><b>{{proj}}</b><span>Home</span><span>Privacy</span></div><div class="body"><div style="text-align:center;padding:10px 0 4px"><div style="font-size:30px">Welcome</div><p style="margin:6px 0 0">Learn about <span class="lnk">building Web apps with ASP.NET Core</span>.</p></div></div></div>
-    <ul class="cplist"><li>O navegador abre a página <b>Welcome</b>, com o nome {{proj}} no menu.</li><li>No Gerenciador de Soluções vês as pastas <code>Pages</code> e <code>wwwroot</code> e o ficheiro <code>Program.cs</code>.</li><li>Não existe nenhuma pasta <code>Controllers</code> nem <code>Components</code>.</li></ul>
+    <ul class="cplist"><li>O navegador abre a página <b>Welcome</b>, com o nome {{proj}} no menu.</li><li>No <b>Gerenciador de Soluções</b> vês as pastas <code>Pages</code> e <code>wwwroot</code> e o ficheiro <code>Program.cs</code>.</li><li>Não existe nenhuma pasta <code>Controllers</code> nem <code>Components</code>.</li></ul>
     <div class="cpb"><button type="button" class="cpsim">Sim, tenho isto</button><button type="button" class="cpnao" aria-expanded="false">Não, está diferente</button></div>
     <div class="cpajuda" hidden><b>Experimenta por esta ordem:</b><ol><li>Se existe uma pasta <code>Controllers</code> ou <code>Components</code>, escolheste o modelo errado (MVC ou Blazor). Fecha a solução e cria o projeto de novo: é mais rápido do que corrigir.</li><li>Se o navegador diz que a ligação não é segura, vê <a href="#erros" data-erro="e-https">o erro do certificado</a>.</li><li>Se aparece <i>address already in use</i>, a aplicação já estava a correr: vê <a href="#erros" data-erro="e-porta">este erro</a>.</li></ol><p class="cpfim">Se continuar diferente, mostra ao professor o ecrã e a mensagem de erro completa.</p></div>
   </div>
@@ -709,7 +710,7 @@ public class IndexModel : PageModel
     
     <ul class="cplist"><li>Abriste <code>Pages/Index.cshtml</code> e, pela seta ao lado, o <code>Index.cshtml.cs</code>.</li><li>Encontraste a linha <code>@RenderBody()</code> no <code>_Layout.cshtml</code>.</li><li>Consegues dizer por palavras tuas: o <code>.cshtml</code> <b>mostra</b>, o <code>.cshtml.cs</code> <b>prepara os dados</b>.</li></ul>
     <div class="cpb"><button type="button" class="cpsim">Sim, tenho isto</button><button type="button" class="cpnao" aria-expanded="false">Não, está diferente</button></div>
-    <div class="cpajuda" hidden><b>Experimenta por esta ordem:</b><ol><li>Se não encontras um ficheiro, clica no Gerenciador de Soluções e usa a caixa de pesquisa no topo (<kbd>Ctrl</kbd> + <kbd>;</kbd>). Escreve parte do nome.</li><li>Relê o diagrama do início do capítulo, seguindo os números 1, 2 e 3.</li><li>Explica a um colega o que faz cada um dos dois ficheiros. Se não conseguires, pede ajuda antes da Parte 2: tudo o resto assenta nesta ideia.</li></ol><p class="cpfim">Se continuar diferente, mostra ao professor o ecrã e a mensagem de erro completa.</p></div>
+    <div class="cpajuda" hidden><b>Experimenta por esta ordem:</b><ol><li>Se não encontras um ficheiro, clica no <b>Gerenciador de Soluções</b> e usa a caixa de pesquisa no topo (<kbd>Ctrl</kbd> + <kbd>;</kbd>). Escreve parte do nome.</li><li>Relê o diagrama do início do capítulo, pela ordem dos números 1, 2 e 3.</li><li>Explica a um colega o que faz cada um dos dois ficheiros. Se não conseguires, pede ajuda antes da Parte 2: tudo o resto assenta nesta ideia.</li></ol><p class="cpfim">Se continuar diferente, mostra ao professor o ecrã e a mensagem de erro completa.</p></div>
   </div>
 <div class="tabs tniveis">
   <div role="tablist"><button role="tab">Nível 1 · Base</button><button role="tab">Nível 2 · Intermédio</button><button role="tab">Nível 3 · Desafio</button></div>
@@ -725,7 +726,7 @@ public class IndexModel : PageModel
 <div class="tarefa n2" data-id="t-razor-2" data-nivel="2">
   <h4>Nível 2: bom dia, boa tarde, boa noite</h4>
   <p>Na página "Sobre", mostra uma saudação que depende da hora: "Bom dia" até às 12h, "Boa tarde" até às 20h e "Boa noite" depois.</p>
-  <ul class="crit"><li>A decisão (<code>if</code>) está no <code>OnGet()</code> do PageModel, não no <code>.cshtml</code>.</li><li>O <code>.cshtml</code> só mostra o valor, com <code>@Model.Saudacao</code>.</li><li>Testaste as três mensagens, mudando temporariamente as horas na condição.</li></ul>
+  <ul class="crit"><li>A decisão (<code>if</code>) está no <code>OnGet()</code> do PageModel, não no <code>.cshtml</code>.</li><li>O <code>.cshtml</code> só mostra o valor, com <code>@Model.Saudacao</code>.</li><li>Testaste as três mensagens (para isso, muda temporariamente as horas na condição).</li></ul>
   <details><summary>Pista</summary><p><code>var hora = DateTime.Now.Hour;</code> e depois <code>if (hora &lt; 12) ... else if (hora &lt; 20) ... else ...</code></p></details>
 </div>
   </div>
@@ -797,7 +798,7 @@ public class IndexModel : PageModel
   <div role="tabpanel">
 <div class="tarefa" data-id="t-layout">
   <h4>Tarefa prática: a cor da {{local}}</h4>
-  <p>Muda a barra de navegação para fundo azul com texto branco, usando apenas classes do Bootstrap 5 (sem CSS próprio).</p>
+  <p>Muda a barra de navegação para fundo azul com texto branco, só com classes do Bootstrap 5 (sem CSS próprio).</p>
   <ul class="crit"><li>A barra fica azul em todas as páginas.</li><li>A marca e todas as entradas do menu ficam legíveis (texto claro).</li><li>Não escreveste CSS: só trocaste classes no <code>_Layout.cshtml</code>.</li><li>Em ecrã estreito, o botão do menu (hambúrguer) continua visível.</li></ul>
   <details><summary>Pista</summary><p>Na <code>&lt;nav&gt;</code>, troca <code>navbar-light bg-white</code> por <code>navbar-dark bg-primary</code>. Nos links, troca <code>text-dark</code> por <code>text-white</code>.</p></details>
 </div>
@@ -812,7 +813,7 @@ public class IndexModel : PageModel
   <div role="tabpanel">
 <div class="tarefa n3" data-id="t-layout-3" data-nivel="3">
   <h4>Desafio: um estilo próprio</h4>
-  <p>Dá ao rodapé uma cor de fundo e um tipo de letra próprios, escrevendo CSS em <code>wwwroot/css/site.css</code>.</p>
+  <p>Dá ao rodapé uma cor de fundo e um tipo de letra próprios, com CSS escrito por ti em <code>wwwroot/css/site.css</code>.</p>
   <ul class="crit"><li>Criaste uma classe tua (por exemplo <code>.rodape-{{proj}}</code>) e aplicaste-a ao <code>&lt;footer&gt;</code>.</li><li>A regra está no <code>site.css</code>, não num atributo <code>style</code>.</li><li>Sabes resolver o caso em que a alteração não aparece (recarregar com <kbd>Ctrl</kbd> + <kbd>F5</kbd>).</li></ul>
 </div>
   </div>
@@ -823,7 +824,7 @@ public class IndexModel : PageModel
 <section class="cap" id="entrada" data-titulo="Página de entrada" data-parte="Parte 1 · Razor Pages">
   <p class="kicker">Capítulo 5</p>
   <h2 class="t">Alterar a página de entrada</h2>
-  <p class="lead">Vais substituir o "Welcome" por três colunas de apresentação, usando a grelha do Bootstrap 5.</p>
+  <p class="lead">Vais substituir o "Welcome" por três colunas de apresentação, feitas com a grelha do Bootstrap 5.</p>
   <div class="meta"><span>Tempo: 15 min</span><span>Ficheiro: Pages/Index.cshtml</span></div>
 
   <ol class="passos">
@@ -855,8 +856,8 @@ public class IndexModel : PageModel
         <div class="row g-0 border mb-4 position-relative">
             <div class="col p-4 d-flex flex-column">
                 <p class="card-text mb-auto">
-                    Pode construir a aplicação seguindo os passos
-                    numa série de tutoriais.
+                    Pode construir a aplicação passo a passo,
+                    com uma série de tutoriais.
                 </p>
                 <p>
                     <a href="https://learn.microsoft.com/aspnet/core/data/ef-rp/intro"
@@ -895,7 +896,7 @@ public class IndexModel : PageModel
     <div class="nav"><b>{{app}}</b><span class="on">Início</span><span>Sobre</span><span>{{A.menu}}</span><span>{{B.P}}</span><span>{{D.P}}</span><span>{{C.P}}</span></div>
     <div class="body"><div class="cards3">
       <div>{{app}} é uma aplicação de exemplo que demonstra como utilizar Entity Framework Core numa aplicação WEB ASP.NET Core Razor Pages.</div>
-      <div>Pode construir a aplicação seguindo os passos numa série de tutoriais.<br><span class="lnk">Tutorial completo</span></div>
+      <div>Pode construir a aplicação passo a passo, com uma série de tutoriais.<br><span class="lnk">Tutorial completo</span></div>
       <div>Pode fazer o download do projeto completo no GitHub.<br><span class="lnk">Código do projeto</span></div>
     </div></div>
     <div class="foot">© 2026 - {{app}} - <span class="lnk">Privacy</span></div>
@@ -977,7 +978,7 @@ public class IndexModel : PageModel
     <tr><td><code>&lt;TargetFramework&gt;net11.0&lt;/TargetFramework&gt;</code></td><td>11.0.x</td></tr>
   </table>
   <ol class="passos">
-    <li>No Gerenciador de Soluções, faz duplo clique no projeto <b>EscolaGabrielPereira</b> e confirma que aparece <code>net10.0</code>.</li>
+    <li>No <b>Gerenciador de Soluções</b>, faz duplo clique no projeto <b>{{proj}}</b> e confirma que aparece <code>net10.0</code>.</li>
   </ol>
 
   <div class="quiz" data-certa="2">
@@ -1038,7 +1039,7 @@ public class IndexModel : PageModel
       <ol class="passos">
         <li>Menu <b>Ferramentas › Gerenciador de Pacotes do NuGet › Gerenciar Pacotes do NuGet para a Solução...</b></li>
         <li>No separador <b>Procurar</b>, pesquisa <code>Microsoft.EntityFrameworkCore.SqlServer</code>.</li>
-        <li>Marca o projeto EscolaGabrielPereira e, na lista <b>Versão</b>, escolhe a última <b>10.0.x</b> (em dezembro de 2026: 10.0.15). Não escolhas 11.0.0 nem versões "preview". Clica em <b>Instalar</b> e aceita a licença.</li>
+        <li>Marca o projeto <b>{{proj}}</b> e, na lista <b>Versão</b>, escolhe a última <b>10.0.x</b> (em dezembro de 2026: 10.0.15). Não escolhas 11.0.0 nem versões "preview". Clica em <b>Instalar</b> e aceita a licença.</li>
         <li>Repete para <code>Microsoft.EntityFrameworkCore.Tools</code>, com <b>a mesma versão</b>.</li>
       </ol>
     </div>
@@ -1054,7 +1055,7 @@ Install-Package Microsoft.EntityFrameworkCore.Tools -Version 10.0.15</script></l
   </div>
 
   <ol class="passos">
-    <li>Verifica em <b>Dependências › Pacotes</b> no Gerenciador de Soluções: os dois pacotes devem aparecer com a mesma versão 10.0.x.</li>
+    <li>Verifica em <b>Dependências › Pacotes</b> no <b>Gerenciador de Soluções</b>: os dois pacotes devem aparecer com a mesma versão 10.0.x.</li>
   </ol>
   <div class="nota"><b>E o pacote de scaffolding?</b><p>O <code>Microsoft.VisualStudio.Web.CodeGeneration.Design</code> é instalado automaticamente no capítulo 11, na primeira vez que gerares páginas.</p></div>
   <div class="conf">Número da última versão 10.0.x à data da aula (10.0.15 em dezembro de 2026) e nomes dos menus NuGet na interface pt-BR.</div>
@@ -1077,7 +1078,7 @@ Install-Package Microsoft.EntityFrameworkCore.Tools -Version 10.0.15</script></l
   <div role="tabpanel">
 <div class="tarefa" data-id="t-nuget">
   <h4>Tarefa prática: ler o ficheiro do projeto</h4>
-  <p>Abre o ficheiro do projeto (duplo clique em EscolaGabrielPereira) e encontra as linhas que os pacotes acrescentaram.</p>
+  <p>Abre o ficheiro do projeto (duplo clique em <b>{{proj}}</b>) e encontra as linhas que os pacotes acrescentaram.</p>
   <ul class="crit"><li>Encontraste as duas linhas <code>&lt;PackageReference&gt;</code> e a versão de cada uma.</li><li>As duas versões são iguais e começam por <code>10.</code>.</li><li>Sabes explicar porque é que o <code>TargetFramework</code> e a versão dos pacotes têm de bater certo.</li></ul>
 </div>
   </div>
@@ -1146,7 +1147,7 @@ Install-Package Microsoft.EntityFrameworkCore.Tools -Version 10.0.15</script></l
   </figure>
 
   <ol class="passos">
-    <li>No Gerenciador de Soluções, botão direito no projeto › <b>Adicionar › Nova Pasta</b>, com o nome <code>Models</code>.</li>
+    <li>No <b>Gerenciador de Soluções</b>, botão direito no projeto › <b>Adicionar › Nova Pasta</b>, com o nome <code>Models</code>.</li>
     <li>Botão direito na pasta Models › <b>Adicionar › Classe...</b> e cria <code>{{B.c}}.cs</code>. Substitui o conteúdo pelo código do separador {{B.S}}.</li>
     <li>Faz o mesmo para <code>{{A.c}}.cs</code>, <code>{{D.c}}.cs</code> e <code>{{C.c}}.cs</code>.</li>
     <li>Compila (<kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>B</kbd>). Deve aparecer "Compilação bem-sucedida" ou zero erros.</li>
@@ -1270,9 +1271,9 @@ public class {{C.c}}
   <div class="cp" data-cp="modelos">
     <div class="cphd"><span class="cpico" aria-hidden="true">✓</span><div><b>Ponto de verificação</b><span>Antes de passares às tarefas, confirma que tens isto.</span></div><span class="cpok">Confirmado</span></div>
     <div class="arvm" aria-label="Gerenciador de Soluções"><div>▾ {{proj}}</div><div class="i1">▾ Models</div><div class="i2">{{B.c}}.cs</div><div class="i2">{{A.c}}.cs</div><div class="i2">{{D.c}}.cs</div><div class="i2">{{C.c}}.cs</div></div><div class="errlist" aria-label="Lista de Erros"><span class="x">✕ 0 Erros</span><span class="w">⚠ 0 Avisos</span></div>
-    <ul class="cplist"><li>A pasta <code>Models</code> tem os quatro ficheiros, com estes nomes exatos.</li><li>Depois de compilar (<kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>B</kbd>), a Lista de Erros mostra <b>0 erros</b>.</li><li>Todas as classes começam por <code>namespace {{proj}}.Models;</code>.</li></ul>
+    <ul class="cplist"><li>A pasta <code>Models</code> tem os quatro ficheiros, com estes nomes exatos.</li><li>Depois de compilar (<kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>B</kbd>), a <b>Lista de Erros</b> mostra <b>0 erros</b>.</li><li>Todas as classes começam por <code>namespace {{proj}}.Models;</code>.</li></ul>
     <div class="cpb"><button type="button" class="cpsim">Sim, tenho isto</button><button type="button" class="cpnao" aria-expanded="false">Não, está diferente</button></div>
-    <div class="cpajuda" hidden><b>Experimenta por esta ordem:</b><ol><li>Abre a Lista de Erros (menu Exibir › Lista de Erros) e trata só do <b>primeiro</b> erro. Muitas vezes os outros desaparecem.</li><li>Erro CS0246 ("não pode ser encontrado"): falta um <code>using</code> ou o nome está mal escrito. Vê <a href="#erros" data-erro="e-cs0246">CS0246</a>.</li><li>Erro CS1002 ("; esperado"): falta um ponto e vírgula na linha indicada ou na anterior. Vê <a href="#erros" data-erro="e-cs1002">CS1002</a>.</li><li>Erro CS1061 ("não contém uma definição"): há uma diferença de maiúsculas/minúsculas, como <code>nome</code> em vez de <code>Nome</code>. Vê <a href="#erros" data-erro="e-cs1061">CS1061</a>.</li></ol><p class="cpfim">Se continuar diferente, mostra ao professor o ecrã e a mensagem de erro completa.</p></div>
+    <div class="cpajuda" hidden><b>Experimenta por esta ordem:</b><ol><li>Abre a <b>Lista de Erros</b> (menu <b>Exibir › Lista de Erros</b>) e trata só do <b>primeiro</b> erro. Muitas vezes os outros desaparecem.</li><li>Erro CS0246 ("não pode ser encontrado"): falta um <code>using</code> ou o nome está mal escrito. Vê <a href="#erros" data-erro="e-cs0246">CS0246</a>.</li><li>Erro CS1002 ("; esperado"): falta um ponto e vírgula na linha indicada ou na anterior. Vê <a href="#erros" data-erro="e-cs1002">CS1002</a>.</li><li>Erro CS1061 ("não contém uma definição"): há uma diferença de maiúsculas/minúsculas, como <code>nome</code> em vez de <code>Nome</code>. Vê <a href="#erros" data-erro="e-cs1061">CS1061</a>.</li></ol><p class="cpfim">Se continuar diferente, mostra ao professor o ecrã e a mensagem de erro completa.</p></div>
   </div>
 <div class="tabs tniveis">
   <div role="tablist"><button role="tab">Nível 1 · Base</button><button role="tab">Nível 2 · Intermédio</button><button role="tab">Nível 3 · Desafio</button></div>
@@ -1402,7 +1403,7 @@ var app = builder.Build();
 <div class="tarefa" data-id="t-contexto">
   <h4>Tarefa prática: sem códigos repetidos</h4>
   <p>Garante que a base de dados não aceita {{B.dois}} {{B.p}} com {{B.cdMesmo}}. Para isso, configura um índice único no <code>{{ctx}}</code>.</p>
-  <ul class="crit"><li>Acrescentaste o método <code>OnModelCreating</code> ao <code>{{ctx}}</code>.</li><li>Configuraste <code>HasIndex({{B.v}} =&gt; {{B.v}}.{{B.cd}}).IsUnique()</code> para a entidade {{B.c}}.</li><li>O projeto compila. Depois do capítulo 10, o índice aparece no Pesquisador de Objetos (pasta Índices da tabela {{B.P}}).</li><li>No capítulo 13, ao tentar gravar {{B.cdMesmo}} duas vezes, a aplicação recusa (com um erro, para já).</li></ul>
+  <ul class="crit"><li>Acrescentaste o método <code>OnModelCreating</code> ao <code>{{ctx}}</code>.</li><li>Configuraste <code>HasIndex({{B.v}} =&gt; {{B.v}}.{{B.cd}}).IsUnique()</code> para a entidade {{B.c}}.</li><li>O projeto compila. Depois do capítulo 10, o índice aparece no <b>Pesquisador de Objetos</b> (pasta <b>Índices</b> da tabela {{B.P}}).</li><li>No capítulo 13, ao tentar gravar {{B.cdMesmo}} duas vezes, a aplicação recusa (com um erro, para já).</li></ul>
   <details><summary>Pista</summary><p><code>protected override void OnModelCreating(ModelBuilder modelBuilder) { modelBuilder.Entity&lt;{{B.c}}&gt;().HasIndex({{B.v}} =&gt; {{B.v}}.{{B.cd}}).IsUnique(); }</code></p></details>
 </div>
   </div>
@@ -1479,7 +1480,7 @@ dotnet ef database update</script>
   </details>
 
   <div class="quiz" data-certa="1">
-    <p class="q">Correste <code>Add-Migration InitialCreate</code>, mas a base de dados ainda não aparece no Pesquisador de Objetos. Porquê?</p>
+    <p class="q">Correste <code>Add-Migration InitialCreate</code>, mas a base de dados ainda não aparece no <b>Pesquisador de Objetos</b>. Porquê?</p>
     <ol><li>O LocalDB não está instalado</li><li>Falta correr <code>Update-Database</code></li><li>A migração tem de se chamar <code>Initial</code></li></ol>
     <p class="exp"><code>Add-Migration</code> só gera código. É o <code>Update-Database</code> que aplica esse código à base de dados.</p>
   </div>
@@ -1496,7 +1497,7 @@ Build started...
 …
 Applying migration '2026…_InitialCreate'.
 <b>Done.</b></pre></div><div class="arvm" aria-label="Pesquisador de Objetos do SQL Server"><div>▾ (localdb)\MSSQLLocalDB</div><div class="i1">▾ Bancos de Dados › {{proj}}</div><div class="i2">▾ Tabelas</div><div class="i3">dbo.__EFMigrationsHistory</div><div class="i3">dbo.{{A.cs}}</div><div class="i3">dbo.{{B.cs}}</div><div class="i3">dbo.{{C.cs}}</div><div class="i3">dbo.{{D.cs}}</div></div>
-    <ul class="cplist"><li>A consola termina com <b>Done.</b> e sem texto a vermelho.</li><li>No Pesquisador de Objetos estão as cinco tabelas (se não aparecerem, clica em Atualizar).</li><li>Existe a pasta <code>Migrations</code> no projeto.</li></ul>
+    <ul class="cplist"><li>A consola termina com <b>Done.</b> e sem texto a vermelho.</li><li>No <b>Pesquisador de Objetos</b> estão as cinco tabelas (se não aparecerem, clica em Atualizar).</li><li>Existe a pasta <code>Migrations</code> no projeto.</li></ul>
     <div class="cpb"><button type="button" class="cpsim">Sim, tenho isto</button><button type="button" class="cpnao" aria-expanded="false">Não, está diferente</button></div>
     <div class="cpajuda" hidden><b>Experimenta por esta ordem:</b><ol><li>Se aparece <b>Build failed</b>, o projeto tem erros de compilação. Corrige-os primeiro. Vê <a href="#erros" data-erro="e-buildfailed">Build failed</a>.</li><li>Se aparece <i>No DbContext was found</i> ou <i>Unable to create a 'DbContext'</i>, revê o capítulo 9. Vê <a href="#erros" data-erro="e-nodbcontext">No DbContext</a> e <a href="#erros" data-erro="e-unablecreate">Unable to create</a>.</li><li>Se aparece <i>A network-related or instance-specific error</i>, o problema está na connection string. Vê <a href="#erros" data-erro="e-network">este erro</a>.</li><li>Se aparece <i>"Add-Migration" não é reconhecido</i>, falta o pacote Tools. Vê <a href="#erros" data-erro="e-addmig">este erro</a>.</li></ol><p class="cpfim">Se continuar diferente, mostra ao professor o ecrã e a mensagem de erro completa.</p></div>
   </div>
@@ -1507,7 +1508,7 @@ Applying migration '2026…_InitialCreate'.
   <h4>Tarefa prática: {{E.t}}</h4>
   <p>Acrescenta a cada {{C.s}} {{E.frase}} (opcional, até {{E.len}} caracteres) e atualiza a base de dados <b>sem a apagar</b>.</p>
   <ul class="crit"><li>A classe <code>{{C.c}}</code> tem <code>public string? {{E.n}} { get; set; }</code> com <code>[StringLength({{E.len}})]</code>.</li><li>Criaste uma migração com um nome descritivo, por exemplo <code>Add{{E.n}}{{C.c}}</code>.</li><li>Depois do <code>Update-Database</code>, a coluna <code>{{E.n}}</code> aparece na tabela {{C.cs}}.</li><li>A tabela <code>__EFMigrationsHistory</code> tem uma linha por cada migração aplicada.</li></ul>
-  <details><summary>Pista</summary><p>Clique direito em <code>__EFMigrationsHistory</code> › <b>Exibir Dados</b> mostra as migrações aplicadas.</p></details>
+  <details><summary>Pista</summary><p>Botão direito do rato em <code>__EFMigrationsHistory</code> › <b>Exibir Dados</b> mostra as migrações aplicadas.</p></details>
 </div>
   </div>
   <div role="tabpanel">
@@ -1709,7 +1710,7 @@ ViewData["{{B.c}}Id"] = new SelectList(_context.{{B.cs}}, "Id", "Nome");</script
     <li>Executa (<kbd>F5</kbd>). Em <b>{{B.P}}</b>, cria {{B.dois}} {{B.p}}, por exemplo {{exB}}.</li>
     <li>Em <b>{{D.P}}</b>, cria {{D.dois}} {{D.p}}.</li>
     <li>Em <b>{{A.P}}</b>, cria três {{A.p}}. Confirma que a lista de {{B.p}} mostra nomes e não números.</li>
-    <li>Em <b>{{C.P}}</b>, cria {{C.dois}} {{C.p}}, escolhendo {{B.s}} e {{D.s}}.</li>
+    <li>Em <b>{{C.P}}</b>, cria {{C.dois}} {{C.p}} e, em cada registo, escolhe {{B.s}} e {{D.s}}.</li>
     <li>Edita {{A.um}} {{A.s}}, muda-lhe {{B.o}} {{B.s}} e confirma na lista.</li>
     <li>Tenta criar {{A.um}} {{A.s}} com um email inválido (por exemplo <code>ana@</code>). Deve aparecer uma mensagem de validação.</li>
     <li>Vê os detalhes de um registo e elimina outro.</li>
@@ -1913,14 +1914,14 @@ protected override void OnModelCreating(ModelBuilder modelBuilder)
   <h2 class="t">Erros comuns e como resolver</h2>
   <p class="lead">Um erro não quer dizer que fizeste tudo mal. Quase sempre é uma letra, um ponto e vírgula ou um passo saltado. Cada erro abaixo explica o que significa e o que fazer, por ordem.</p>
   <div class="nota ok"><b>Como ler um erro, em quatro passos</b><ol class="ler">
-    <li>Abre a <b>Lista de Erros</b> (menu Exibir › Lista de Erros).</li>
+    <li>Abre a <b>Lista de Erros</b> (menu <b>Exibir › Lista de Erros</b>).</li>
     <li>Lê só o <b>primeiro</b> erro. Os outros são muitas vezes consequência dele.</li>
     <li>Faz <b>duplo clique</b> no erro: o Visual Studio abre o ficheiro na linha certa.</li>
     <li>Escreve aqui em baixo o <b>código</b> do erro (por exemplo <code>CS0246</code>) ou uma palavra da mensagem.</li>
   </ol></div>
   <input class="filtro" id="filtroErros" type="search" placeholder="Ex.: CS0246, migration, login, versão" aria-label="Filtrar erros">
   <div id="listaErros">
-  <div class="grupo"><h3>Ao compilar (Lista de Erros)</h3>
+  <div class="grupo"><h3>Ao compilar</h3>
     <details class="err" id="e-cs1002"><summary><span class="cod">CS1002</span>Falta um ponto e vírgula</summary><div class="in">
       <p class="sint">CS1002: ; esperado  (em inglês: ; expected)</p>
       <p class="sig"><b>O que significa:</b> O C# precisa de <code>;</code> no fim de cada instrução. O compilador aponta a linha onde reparou na falta, que às vezes é a seguinte.</p>
@@ -1951,7 +1952,7 @@ protected override void OnModelCreating(ModelBuilder modelBuilder)
     <details class="err" id="e-nu1202"><summary><span class="cod">NU1202</span>Pacote incompatível com net10.0 (versão 11)</summary><div class="in">
       <p class="sint">NU1202: Package Microsoft.EntityFrameworkCore… 11.0.0 is not compatible with net10.0</p>
       <p class="sig"><b>O que significa:</b> O pacote é para o .NET 11, mas o teu projeto é .NET 10. A versão principal tem de ser igual.</p>
-      <div class="fazer"><b>O que fazer:</b><ol><li>No gestor de pacotes, desinstala o pacote.</li><li>Instala de novo escolhendo a última versão 10.0.x na lista.</li><li>Confirma que todos os pacotes EF Core ficam com a mesma versão.</li></ol></div>
+      <div class="fazer"><b>O que fazer:</b><ol><li>No gestor de pacotes, desinstala o pacote.</li><li>Instala-o de novo e escolhe a última versão 10.0.x na lista.</li><li>Confirma que todos os pacotes EF Core ficam com a mesma versão.</li></ol></div>
       <p class="onde">Capítulo relacionado: <a href="#nuget">7. Instalar os pacotes NuGet</a></p></div></details>
     <details class="err" id="e-addmig"><summary>"Add-Migration" não é reconhecido</summary><div class="in">
       <p class="sint">The term 'Add-Migration' is not recognized as the name of a cmdlet…</p>
@@ -1961,7 +1962,7 @@ protected override void OnModelCreating(ModelBuilder modelBuilder)
     <details class="err" id="e-buildfailed"><summary>Build failed na consola</summary><div class="in">
       <p class="sint">Build started... Build failed.</p>
       <p class="sig"><b>O que significa:</b> Antes de criar uma migração, o EF Core compila o projeto. Se o projeto tem erros, pára aqui. O problema não é a migração: é o código.</p>
-      <div class="fazer"><b>O que fazer:</b><ol><li>Abre a Lista de Erros (Exibir › Lista de Erros) e corrige os erros, começando pelo primeiro.</li><li>Compila (<kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>B</kbd>) até ter 0 erros.</li><li>Só depois repete o comando na consola.</li></ol></div>
+      <div class="fazer"><b>O que fazer:</b><ol><li>Abre a <b>Lista de Erros</b> (menu <b>Exibir › Lista de Erros</b>) e corrige os erros, a começar pelo primeiro.</li><li>Compila (<kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>B</kbd>) até ter 0 erros.</li><li>Só depois repete o comando na consola.</li></ol></div>
       <p class="onde">Capítulo relacionado: <a href="#modelos">8. Criar os modelos</a></p></div></details>
     <details class="err" id="e-nodbcontext"><summary>No DbContext was found</summary><div class="in">
       <p class="sint">No DbContext was found in assembly '{{proj}}'. Ensure that you're using the correct assembly…</p>
@@ -2003,7 +2004,7 @@ protected override void OnModelCreating(ModelBuilder modelBuilder)
     <details class="err" id="e-login"><summary>"Cannot open database" ou "Login failed for user"</summary><div class="in">
       <p class="sint">Cannot open database "{{proj}}" requested by the login. The login failed. Login failed for user 'PC\aluno'.</p>
       <p class="sig"><b>O que significa:</b> O servidor existe, mas a base de dados com esse nome não. Ou ainda não correste <code>Update-Database</code>, ou o nome em <code>Database=</code> é diferente.</p>
-      <div class="fazer"><b>O que fazer:</b><ol><li>Na consola, corre <code>Update-Database</code>.</li><li>Confirma que o nome depois de <code>Database=</code> no <code>appsettings.json</code> é o que aparece no Pesquisador de Objetos.</li></ol></div>
+      <div class="fazer"><b>O que fazer:</b><ol><li>Na consola, corre <code>Update-Database</code>.</li><li>Confirma que o nome depois de <code>Database=</code> no <code>appsettings.json</code> é o que aparece no <b>Pesquisador de Objetos</b>.</li></ol></div>
       <p class="onde">Capítulo relacionado: <a href="#migracoes">10. Criar a base de dados</a></p></div></details>
     <details class="err" id="e-invobj"><summary>"Invalid object name"</summary><div class="in">
       <p class="sint">Invalid object name '{{A.cs}}'.</p>
@@ -2070,6 +2071,7 @@ protected override void OnModelCreating(ModelBuilder modelBuilder)
   </div>
   </div>
   <p id="semErros" hidden>Nenhum erro corresponde à pesquisa. Copia a mensagem completa e mostra-a ao professor.</p>
+  <p class="ilu">As mensagens de erro aparecem como o Visual Studio as mostra: em português do Brasil ou em inglês. Não estão traduzidas para português europeu, para as reconheceres no ecrã.</p>
   <div class="conf">Os textos dos erros CS0246, CS0103 e CS1061 estão no formato do Visual Studio em português do Brasil e podem variar ligeiramente. A pesquisa pelo código (CSxxxx) funciona sempre. A mensagem "pending changes" é a do EF Core 9 e 10.</div>
 </section>
 
@@ -2851,7 +2853,7 @@ function leiaMe(cap, lista) {
   passos.push('Copia os ficheiros deste pacote (exceto os .txt) para a pasta do projeto, a que tem o ficheiro .csproj, e aceita substituir.');
   passos.push('Abre Pages/Shared/_Layout-ALTERACOES.txt e aplica as alterações à mão no _Layout.cshtml. Depois podes apagar o .txt.');
   if (n >= ordem('nuget')) passos.push('O ficheiro .csproj já tem os pacotes EF Core 10.0.x. Ao compilar (Ctrl+Shift+B), o Visual Studio descarrega-os.');
-  if (n >= ordem('migracoes')) passos.push('Base de dados: apaga a pasta Migrations, se existir. Na Consola do Gerenciador de Pacotes: Drop-Database (confirma), Add-Migration InitialCreate e Update-Database.');
+  if (n >= ordem('migracoes')) passos.push('Base de dados: apaga a pasta Migrations, se existir. Na consola do Visual Studio ("Console do Gerenciador de Pacotes"): Drop-Database (confirma), Add-Migration InitialCreate e Update-Database.');
   if (n >= ordem('crud')) passos.push('As páginas CRUD não vêm no pacote: gera-as com scaffolding, como no capítulo 11 (cerca de 2 minutos por entidade).');
   if (n >= ordem('ajustes')) passos.push('Aplica os ajustes descritos em AJUSTES-PAGINAS.txt.');
   passos.push('Compila e executa (F5). Continua o guia a partir do capítulo ' + (n + 1) + '.');
@@ -2866,7 +2868,7 @@ function leiaMe(cap, lista) {
     'COMO USAR',
     ...passos.map((t, i) => (i + 1) + '. ' + t),
     '',
-    'ATENÇÃO: os ficheiros do pacote substituem os teus, incluindo o que fizeste',
+    'ATENÇÃO: os ficheiros do pacote substituem os teus, também o que fizeste',
     'nas tarefas práticas. Se tiveres trabalho teu nesses ficheiros, guarda-o antes.',
     '',
     'FICHEIROS',
