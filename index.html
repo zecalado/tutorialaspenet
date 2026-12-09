@@ -311,6 +311,58 @@ body.proj .kicker{font-size:18px}
 @media (prefers-reduced-motion:reduce){.percurso a{transition:none}}
 body.proj .percurso{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
 body.proj .percurso b{font-size:20px}
+
+/* pontos de verificação */
+.cp{border:2px dashed color-mix(in srgb,var(--ok) 55%,transparent);border-radius:18px;padding:16px 18px;margin:28px 0 22px;background:var(--card)}
+.cphd{display:flex;gap:12px;align-items:center;margin-bottom:10px}
+.cphd b{display:block;font-size:18px;color:var(--title)}
+.cphd span{font-size:14px;color:var(--mute)}
+.cpico{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--oksoft);color:var(--ok);font-weight:800;border:2px solid var(--ok)}
+.cphd .cpok{display:none;margin-left:auto;background:#0e9f6e;color:#fff;font-weight:700;font-size:13px;padding:3px 12px;border-radius:14px}
+.cp.ok{border-style:solid;background:var(--oksoft)}
+.cp.ok .cpico{background:#0e9f6e;color:#fff;border-color:#0e9f6e}
+.cp.ok .cphd .cpok{display:inline-block}
+.cplist{margin:12px 0;padding-left:1.3em}
+.cplist li{margin:4px 0}
+.cpb{display:flex;flex-wrap:wrap;gap:8px}
+.cpb button{border-radius:12px;min-height:44px;padding:0 16px;border:2px solid var(--line);background:var(--card);color:var(--ink);font-weight:600}
+.cpb .cpsim{background:#0e9f6e;border-color:#0e9f6e;color:#fff}
+.cpb .cpnao[aria-expanded=true]{border-color:var(--warn);background:var(--warnsoft)}
+.cpajuda{margin-top:12px;padding:12px 16px;border-radius:12px;background:var(--warnsoft);border:2px solid color-mix(in srgb,var(--warn) 35%,transparent)}
+.cpajuda ol{margin:6px 0;padding-left:1.4em}.cpajuda li{margin:4px 0}
+.cpfim{font-size:14px;color:var(--mute);margin:6px 0 0}
+.browser.mini{max-width:560px;margin:10px 0 6px;box-shadow:none}
+.browser.mini .nav{padding:8px 14px}.browser.mini .nav b{font-size:16px}.browser.mini .nav span{font-size:13px}
+.browser.mini .body{padding:12px 14px;font-size:13.5px}
+.saida{max-width:560px;margin:10px 0 6px;border-radius:12px;overflow:hidden;background:#1e1d33;color:#e8e6f2}
+.saida .shd{font-size:12.5px;padding:6px 12px;background:#2b2a45;color:#c9c5de}
+.saida pre{margin:0;padding:10px 12px;font-size:13.5px;line-height:1.5;white-space:pre-wrap;overflow-wrap:anywhere}
+.saida pre b{color:#7ee2a8;font-weight:600}
+.arvm{display:inline-block;vertical-align:top;min-width:260px;max-width:100%;margin:10px 12px 6px 0;padding:8px 12px;border:1px solid #c9c9c9;border-radius:8px;background:#f5f5f5;color:#1b1b1b;font-size:13.5px;font-family:"Segoe UI",system-ui,sans-serif}
+.arvm div{padding:1px 0;overflow-wrap:anywhere}.arvm .i1{padding-left:16px}.arvm .i2{padding-left:32px}.arvm .i3{padding-left:48px}
+.errlist{display:inline-flex;gap:14px;vertical-align:top;margin:10px 0 6px;padding:6px 12px;border:1px solid #c9c9c9;border-radius:8px;background:#f5f5f5;color:#1b1b1b;font-size:13.5px}
+.errlist .x{color:#b3261e}.errlist .w{color:#9a5b00}
+/* erros */
+#listaErros .grupo h3{margin:26px 0 10px}
+details.err summary .cod{display:inline-block;font-family:"Cascadia Code",Consolas,monospace;font-size:13px;background:#2b2d6e;color:#ffd23f;border-radius:8px;padding:1px 8px;margin-right:8px}
+details.err .sig{margin:10px 0 6px}
+details.err .fazer ol{margin:4px 0 8px;padding-left:1.4em}
+details.err .fazer li{margin:3px 0}
+details.err .onde{font-size:14px;color:var(--mute);margin:6px 0 4px}
+details.err:target,details.err.alvo{border-color:var(--accent);box-shadow:0 0 0 3px var(--accentsoft)}
+ol.ler{margin:6px 0 0;padding-left:1.4em}
+/* percurso mínimo */
+.ritmo{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:12px 0 8px}
+.ritmo button{text-align:left;background:var(--card);border:3px solid var(--line);border-radius:18px;padding:14px 16px;color:var(--ink);box-shadow:0 5px 0 var(--shadow);display:flex;flex-direction:column;gap:4px}
+.ritmo button b{font-size:17px}
+.ritmo button span{font-size:14px;color:var(--mute)}
+.ritmo button:hover{border-color:var(--brand)}
+.ritmo button[aria-pressed=true]{border-color:var(--brand);background:var(--brandsoft);box-shadow:0 5px 0 var(--brand)}
+.ritmo button[aria-pressed=true] b::after{content:" · escolhido";font-weight:600;color:var(--brand);font-size:14px}
+body.minimo .tniveis>[role=tablist],body.minimo .opc,body.minimo .tabs [role=tab].nn{display:none}
+body.minimo .tniveis::before{content:"Percurso mínimo: faz a tarefa de nível 1. Os níveis 2 e 3 ficam para quando quiseres ir mais longe.";display:block;font-size:14px;font-weight:600;color:var(--brand);margin:0 0 4px}
+nav.side .percmin{display:inline-block;margin-top:4px;background:#ffd23f;color:#2b2d6e;font-weight:700;border-radius:10px;padding:0 8px;font-size:12px}
+.percurso .opcional{font-size:13px;color:var(--mute)}
 /* modo projeção */
 body.proj .wrap{grid-template-columns:minmax(0,1fr)}
 body.proj nav.side{display:none}
@@ -403,6 +455,12 @@ body.proj ol.passos>li{padding-right:14px}
   <p>Os capítulos e as explicações são iguais para os quatro projetos. Mudam as entidades, o código, os exemplos, as tarefas e os pacotes de recuperação. O progresso é guardado à parte para cada projeto.</p>
   <div class="temas" id="temas" role="group" aria-label="Projetos"></div>
   <div class="temaconf" id="temaConf" hidden><span id="temaMsg"></span><button type="button" class="pri" id="temaSim">Mudar de projeto</button><button type="button" id="temaNao">Cancelar</button></div>
+  <h3 id="ritmoT">Escolhe o teu percurso</h3>
+  <div class="ritmo" role="group" aria-labelledby="ritmoT">
+    <button type="button" data-min="0"><b>Percurso completo</b><span>Todos os capítulos, as tarefas nos três níveis e os desafios extra.</span></button>
+    <button type="button" data-min="1"><b>Percurso mínimo</b><span>Só o essencial para pôr a aplicação a funcionar: tarefas de nível 1, sem a parte opcional nem o desafio N-N. Podes mudar quando quiseres.</span></button>
+  </div>
+
   <h3 id="mapaT">O teu percurso</h3>
   <p>Cada cartão é um capítulo. A barra mostra quantos passos já marcaste como feitos; o cartão a coral é onde deves continuar.</p>
   <ol class="percurso" id="percurso" aria-labelledby="mapaT"></ol>
@@ -464,6 +522,14 @@ body.proj ol.passos>li{padding-right:14px}
   <div class="nota"><b>Porque é que a carga de trabalho importa?</b><p>Ela instala os modelos de projeto web, o SDK do .NET e o <b>SQL Server LocalDB</b>, a pequena base de dados que vais usar na Parte 2.</p></div>
   <div class="nota aviso"><b>Em casa, sem Windows?</b><p>O Visual Studio 2026 e o LocalDB só existem para Windows. Em macOS ou Linux, usa o VS Code com o .NET 10 SDK e o SQLite (vê a caixa "Alternativa SQLite" no capítulo 9). Fala com o professor antes.</p></div>
   <div class="conf">Nome exato da carga de trabalho na interface pt-BR do Visual Studio Installer 2026.</div>
+  <div class="cp" data-cp="preparar">
+    <div class="cphd"><span class="cpico" aria-hidden="true">✓</span><div><b>Ponto de verificação</b><span>Antes de passares às tarefas, confirma que tens isto.</span></div><span class="cpok">Confirmado</span></div>
+    <div class="saida" aria-label="Linha de comandos"><div class="shd">Linha de comandos</div><pre>C:\Users\aluno&gt; dotnet --list-sdks
+<b>10.0.1xx</b> [C:\Program Files\dotnet\sdk]</pre></div>
+    <ul class="cplist"><li>Na linha de comandos aparece pelo menos uma linha a começar por <b>10.</b> (os números seguintes podem ser diferentes).</li><li>No Visual Studio Installer, o Visual Studio 2026 tem a carga de trabalho <b>ASP.NET e desenvolvimento Web</b>.</li></ul>
+    <div class="cpb"><button type="button" class="cpsim">Sim, tenho isto</button><button type="button" class="cpnao" aria-expanded="false">Não, está diferente</button></div>
+    <div class="cpajuda" hidden><b>Experimenta por esta ordem:</b><ol><li>Se aparece <i>"dotnet" não é reconhecido</i>, fecha a linha de comandos e abre outra. Se continuar, reinicia o computador: a instalação pode não ter terminado.</li><li>Se só aparecem linhas a começar por 8. ou 9., falta o .NET 10 SDK. Volta ao passo 2 e confirma a carga de trabalho.</li><li>Num computador da escola sem permissões para instalar, chama o professor: não tentes contornar.</li></ol><p class="cpfim">Se continuar diferente, mostra ao professor o ecrã e a mensagem de erro completa.</p></div>
+  </div>
 </section>
 
 <!-- ============ 2. PROJETO ============ -->
@@ -514,6 +580,13 @@ body.proj ol.passos>li{padding-right:14px}
     <p class="exp">Cada página é um par de ficheiros dentro de <code>Pages</code>. A pasta <code>wwwroot</code> guarda ficheiros estáticos (CSS, JavaScript, imagens).</p>
   </div>
 
+  <div class="cp" data-cp="projeto">
+    <div class="cphd"><span class="cpico" aria-hidden="true">✓</span><div><b>Ponto de verificação</b><span>Antes de passares às tarefas, confirma que tens isto.</span></div><span class="cpok">Confirmado</span></div>
+    <div class="browser mini" aria-label="Exemplo do que deves ver no navegador"><div class="bar"><i></i><i></i><i></i><span class="url">https://localhost:7xxx/</span></div><div class="nav"><b>{{proj}}</b><span>Home</span><span>Privacy</span></div><div class="body"><div style="text-align:center;padding:10px 0 4px"><div style="font-size:30px">Welcome</div><p style="margin:6px 0 0">Learn about <span class="lnk">building Web apps with ASP.NET Core</span>.</p></div></div></div>
+    <ul class="cplist"><li>O navegador abre a página <b>Welcome</b>, com o nome {{proj}} no menu.</li><li>No Gerenciador de Soluções vês as pastas <code>Pages</code> e <code>wwwroot</code> e o ficheiro <code>Program.cs</code>.</li><li>Não existe nenhuma pasta <code>Controllers</code> nem <code>Components</code>.</li></ul>
+    <div class="cpb"><button type="button" class="cpsim">Sim, tenho isto</button><button type="button" class="cpnao" aria-expanded="false">Não, está diferente</button></div>
+    <div class="cpajuda" hidden><b>Experimenta por esta ordem:</b><ol><li>Se existe uma pasta <code>Controllers</code> ou <code>Components</code>, escolheste o modelo errado (MVC ou Blazor). Fecha a solução e cria o projeto de novo: é mais rápido do que corrigir.</li><li>Se o navegador diz que a ligação não é segura, vê <a href="#erros" data-erro="e-https">o erro do certificado</a>.</li><li>Se aparece <i>address already in use</i>, a aplicação já estava a correr: vê <a href="#erros" data-erro="e-porta">este erro</a>.</li></ol><p class="cpfim">Se continuar diferente, mostra ao professor o ecrã e a mensagem de erro completa.</p></div>
+  </div>
 <div class="tabs tniveis">
   <div role="tablist"><button role="tab">Nível 1 · Base</button><button role="tab">Nível 2 · Intermédio</button><button role="tab">Nível 3 · Desafio</button></div>
   <div role="tabpanel">
@@ -631,6 +704,13 @@ public class IndexModel : PageModel
     <p class="exp">A lógica fica no PageModel (<code>.cshtml.cs</code>). O <code>.cshtml</code> só mostra os dados que o PageModel preparou.</p>
   </div>
 
+  <div class="cp" data-cp="razor">
+    <div class="cphd"><span class="cpico" aria-hidden="true">✓</span><div><b>Ponto de verificação</b><span>Antes de passares às tarefas, confirma que tens isto.</span></div><span class="cpok">Confirmado</span></div>
+    
+    <ul class="cplist"><li>Abriste <code>Pages/Index.cshtml</code> e, pela seta ao lado, o <code>Index.cshtml.cs</code>.</li><li>Encontraste a linha <code>@RenderBody()</code> no <code>_Layout.cshtml</code>.</li><li>Consegues dizer por palavras tuas: o <code>.cshtml</code> <b>mostra</b>, o <code>.cshtml.cs</code> <b>prepara os dados</b>.</li></ul>
+    <div class="cpb"><button type="button" class="cpsim">Sim, tenho isto</button><button type="button" class="cpnao" aria-expanded="false">Não, está diferente</button></div>
+    <div class="cpajuda" hidden><b>Experimenta por esta ordem:</b><ol><li>Se não encontras um ficheiro, clica no Gerenciador de Soluções e usa a caixa de pesquisa no topo (<kbd>Ctrl</kbd> + <kbd>;</kbd>). Escreve parte do nome.</li><li>Relê o diagrama do início do capítulo, seguindo os números 1, 2 e 3.</li><li>Explica a um colega o que faz cada um dos dois ficheiros. Se não conseguires, pede ajuda antes da Parte 2: tudo o resto assenta nesta ideia.</li></ol><p class="cpfim">Se continuar diferente, mostra ao professor o ecrã e a mensagem de erro completa.</p></div>
+  </div>
 <div class="tabs tniveis">
   <div role="tablist"><button role="tab">Nível 1 · Base</button><button role="tab">Nível 2 · Intermédio</button><button role="tab">Nível 3 · Desafio</button></div>
   <div role="tabpanel">
@@ -705,6 +785,13 @@ public class IndexModel : PageModel
     <p class="exp">O layout é a moldura comum. Por isso o menu e o rodapé ficam iguais em todo o site.</p>
   </div>
 
+  <div class="cp" data-cp="layout">
+    <div class="cphd"><span class="cpico" aria-hidden="true">✓</span><div><b>Ponto de verificação</b><span>Antes de passares às tarefas, confirma que tens isto.</span></div><span class="cpok">Confirmado</span></div>
+    <div class="browser mini" aria-label="Exemplo do que deves ver no navegador"><div class="bar"><i></i><i></i><i></i><span class="url">https://localhost:7xxx/</span></div><div class="nav"><b>{{app}}</b><span>Início</span><span>Sobre</span><span>{{A.menu}}</span><span>{{B.P}}</span><span>{{D.P}}</span><span>{{C.P}}</span></div><div class="body"><p style="margin:0;color:#6c757d">(conteúdo da página)</p></div><div class="foot">© 2026 - {{app}} - <span class="lnk">Privacy</span></div></div>
+    <ul class="cplist"><li>O menu mostra o nome <b>{{app}}</b> e as seis entradas.</li><li>O rodapé mostra © 2026 - {{app}}.</li><li>O separador do navegador mostra {{app}}, com espaços.</li></ul>
+    <div class="cpb"><button type="button" class="cpsim">Sim, tenho isto</button><button type="button" class="cpnao" aria-expanded="false">Não, está diferente</button></div>
+    <div class="cpajuda" hidden><b>Experimenta por esta ordem:</b><ol><li>Confirma que gravaste o ficheiro (<kbd>Ctrl</kbd> + <kbd>S</kbd>). Um ficheiro por gravar tem um <b>*</b> no nome do separador.</li><li>Para a aplicação (<kbd>Shift</kbd> + <kbd>F5</kbd>), volta a executar (<kbd>F5</kbd>) e, no navegador, recarrega com <kbd>Ctrl</kbd> + <kbd>F5</kbd>.</li><li>Se o menu ficou desalinhado ou aparece texto estranho, faltou uma etiqueta de fecho (<code>&lt;/li&gt;</code> ou <code>&lt;/ul&gt;</code>). Copia de novo o bloco do passo 3 com o botão <b>Copiar</b>.</li></ol><p class="cpfim">Se continuar diferente, mostra ao professor o ecrã e a mensagem de erro completa.</p></div>
+  </div>
 <div class="tabs tniveis">
   <div role="tablist"><button role="tab">Nível 1 · Base</button><button role="tab">Nível 2 · Intermédio</button><button role="tab">Nível 3 · Desafio</button></div>
   <div role="tabpanel">
@@ -822,6 +909,13 @@ public class IndexModel : PageModel
     <p class="exp">O projeto usa Bootstrap 5, onde <code>no-gutters</code> foi substituída por <code>g-0</code>. Uma classe que não existe é ignorada sem dar erro.</p>
   </div>
 
+  <div class="cp" data-cp="entrada">
+    <div class="cphd"><span class="cpico" aria-hidden="true">✓</span><div><b>Ponto de verificação</b><span>Antes de passares às tarefas, confirma que tens isto.</span></div><span class="cpok">Confirmado</span></div>
+    
+    <ul class="cplist"><li>A página inicial tem as <b>três colunas</b> da maqueta acima, lado a lado num ecrã largo.</li><li>Ao estreitar a janela, as colunas ficam umas por baixo das outras.</li><li>O menu e o rodapé continuam iguais (vêm do layout).</li></ul>
+    <div class="cpb"><button type="button" class="cpsim">Sim, tenho isto</button><button type="button" class="cpnao" aria-expanded="false">Não, está diferente</button></div>
+    <div class="cpajuda" hidden><b>Experimenta por esta ordem:</b><ol><li>Se aparece um erro sobre <code>IndexModel</code> ou a página fica em branco, apagaste as duas primeiras linhas. O ficheiro tem de começar por <code>@page</code> e <code>@model IndexModel</code>. Vê <a href="#erros" data-erro="e-model">este erro</a>.</li><li>Se as colunas aparecem sempre umas por baixo das outras, falta a <code>&lt;div class="row"&gt;</code> à volta delas.</li><li>Se há espaço entre as colunas, verifica se escreveste <code>g-0</code> (Bootstrap 5) e não <code>no-gutters</code>.</li></ol><p class="cpfim">Se continuar diferente, mostra ao professor o ecrã e a mensagem de erro completa.</p></div>
+  </div>
 <div class="tabs tniveis">
   <div role="tablist"><button role="tab">Nível 1 · Base</button><button role="tab">Nível 2 · Intermédio</button><button role="tab">Nível 3 · Desafio</button></div>
   <div role="tabpanel">
@@ -892,6 +986,13 @@ public class IndexModel : PageModel
     <p class="exp">A classe descreve a tabela; cada objeto criado a partir dela é um registo.</p>
   </div>
 
+  <div class="cp" data-cp="efcore">
+    <div class="cphd"><span class="cpico" aria-hidden="true">✓</span><div><b>Ponto de verificação</b><span>Antes de passares às tarefas, confirma que tens isto.</span></div><span class="cpok">Confirmado</span></div>
+    <div class="saida" aria-label="{{proj}}.csproj"><div class="shd">{{proj}}.csproj</div><pre>&lt;TargetFramework&gt;<b>net10.0</b>&lt;/TargetFramework&gt;</pre></div>
+    <ul class="cplist"><li>O ficheiro do projeto mostra <code>net10.0</code>.</li><li>Consegues completar: uma <b>classe</b> corresponde a uma ______, um <b>objeto</b> corresponde a uma ______.</li></ul>
+    <div class="cpb"><button type="button" class="cpsim">Sim, tenho isto</button><button type="button" class="cpnao" aria-expanded="false">Não, está diferente</button></div>
+    <div class="cpajuda" hidden><b>Experimenta por esta ordem:</b><ol><li>Se aparece <code>net9.0</code> ou <code>net11.0</code>, o projeto foi criado com outra versão. Fala com o professor antes de continuar: as versões dos pacotes dependem disto.</li><li>Se não sabes completar a frase, volta à tabela "C# ⟷ SQL Server" do início do capítulo (resposta: tabela, linha).</li></ol><p class="cpfim">Se continuar diferente, mostra ao professor o ecrã e a mensagem de erro completa.</p></div>
+  </div>
 <div class="tabs tniveis">
   <div role="tablist"><button role="tab">Nível 1 · Base</button><button role="tab">Nível 2 · Intermédio</button><button role="tab">Nível 3 · Desafio</button></div>
   <div role="tabpanel">
@@ -964,6 +1065,13 @@ Install-Package Microsoft.EntityFrameworkCore.Tools -Version 10.0.15</script></l
     <p class="exp">A versão principal dos pacotes tem de ser igual à do .NET do projeto, e os pacotes EF Core devem ter todos a mesma versão.</p>
   </div>
 
+  <div class="cp" data-cp="nuget">
+    <div class="cphd"><span class="cpico" aria-hidden="true">✓</span><div><b>Ponto de verificação</b><span>Antes de passares às tarefas, confirma que tens isto.</span></div><span class="cpok">Confirmado</span></div>
+    <div class="arvm" aria-label="Gerenciador de Soluções"><div>▾ {{proj}}</div><div class="i1">▾ Dependências</div><div class="i2">▾ Pacotes</div><div class="i3">Microsoft.EntityFrameworkCore.SqlServer <b>(10.0.x)</b></div><div class="i3">Microsoft.EntityFrameworkCore.Tools <b>(10.0.x)</b></div></div>
+    <ul class="cplist"><li>Em <b>Dependências › Pacotes</b> estão os dois pacotes.</li><li>Os dois têm <b>a mesma versão</b>, começada por 10.0.</li></ul>
+    <div class="cpb"><button type="button" class="cpsim">Sim, tenho isto</button><button type="button" class="cpnao" aria-expanded="false">Não, está diferente</button></div>
+    <div class="cpajuda" hidden><b>Experimenta por esta ordem:</b><ol><li>Se um pacote está em 11.0.0, desinstala-o e instala a última 10.0.x. Vê <a href="#erros" data-erro="e-nu1202">o erro NU1202</a>.</li><li>Se as versões são diferentes (por exemplo 10.0.15 e 10.0.12), atualiza o mais antigo para ficar igual ao outro.</li><li>Se a pasta Pacotes não existe, os pacotes foram instalados noutro projeto ou não chegaram a instalar. Repete o passo 3 e confirma que o projeto {{proj}} está marcado.</li></ol><p class="cpfim">Se continuar diferente, mostra ao professor o ecrã e a mensagem de erro completa.</p></div>
+  </div>
 <div class="tabs tniveis">
   <div role="tablist"><button role="tab">Nível 1 · Base</button><button role="tab">Nível 2 · Intermédio</button><button role="tab">Nível 3 · Desafio</button></div>
   <div role="tabpanel">
@@ -1159,6 +1267,13 @@ public class {{C.c}}
     <p class="exp">Com o EF Core, a classe é a fonte da verdade. Alteras o modelo e geras uma migração (capítulo 10) que altera a tabela.</p>
   </div>
 
+  <div class="cp" data-cp="modelos">
+    <div class="cphd"><span class="cpico" aria-hidden="true">✓</span><div><b>Ponto de verificação</b><span>Antes de passares às tarefas, confirma que tens isto.</span></div><span class="cpok">Confirmado</span></div>
+    <div class="arvm" aria-label="Gerenciador de Soluções"><div>▾ {{proj}}</div><div class="i1">▾ Models</div><div class="i2">{{B.c}}.cs</div><div class="i2">{{A.c}}.cs</div><div class="i2">{{D.c}}.cs</div><div class="i2">{{C.c}}.cs</div></div><div class="errlist" aria-label="Lista de Erros"><span class="x">✕ 0 Erros</span><span class="w">⚠ 0 Avisos</span></div>
+    <ul class="cplist"><li>A pasta <code>Models</code> tem os quatro ficheiros, com estes nomes exatos.</li><li>Depois de compilar (<kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>B</kbd>), a Lista de Erros mostra <b>0 erros</b>.</li><li>Todas as classes começam por <code>namespace {{proj}}.Models;</code>.</li></ul>
+    <div class="cpb"><button type="button" class="cpsim">Sim, tenho isto</button><button type="button" class="cpnao" aria-expanded="false">Não, está diferente</button></div>
+    <div class="cpajuda" hidden><b>Experimenta por esta ordem:</b><ol><li>Abre a Lista de Erros (menu Exibir › Lista de Erros) e trata só do <b>primeiro</b> erro. Muitas vezes os outros desaparecem.</li><li>Erro CS0246 ("não pode ser encontrado"): falta um <code>using</code> ou o nome está mal escrito. Vê <a href="#erros" data-erro="e-cs0246">CS0246</a>.</li><li>Erro CS1002 ("; esperado"): falta um ponto e vírgula na linha indicada ou na anterior. Vê <a href="#erros" data-erro="e-cs1002">CS1002</a>.</li><li>Erro CS1061 ("não contém uma definição"): há uma diferença de maiúsculas/minúsculas, como <code>nome</code> em vez de <code>Nome</code>. Vê <a href="#erros" data-erro="e-cs1061">CS1061</a>.</li></ol><p class="cpfim">Se continuar diferente, mostra ao professor o ecrã e a mensagem de erro completa.</p></div>
+  </div>
 <div class="tabs tniveis">
   <div role="tablist"><button role="tab">Nível 1 · Base</button><button role="tab">Nível 2 · Intermédio</button><button role="tab">Nível 3 · Desafio</button></div>
   <div role="tabpanel">
@@ -1274,6 +1389,13 @@ var app = builder.Build();
     <p class="exp">Se a chave não for encontrada, <code>GetConnectionString</code> devolve <code>null</code> e o EF Core não sabe a que base de dados ligar.</p>
   </div>
 
+  <div class="cp" data-cp="contexto">
+    <div class="cphd"><span class="cpico" aria-hidden="true">✓</span><div><b>Ponto de verificação</b><span>Antes de passares às tarefas, confirma que tens isto.</span></div><span class="cpok">Confirmado</span></div>
+    <div class="arvm" aria-label="Gerenciador de Soluções"><div>▾ {{proj}}</div><div class="i1">▾ Data</div><div class="i2">{{ctx}}.cs</div><div class="i1">▸ Models</div><div class="i1">appsettings.json</div><div class="i1">Program.cs</div></div><div class="errlist" aria-label="Lista de Erros"><span class="x">✕ 0 Erros</span><span class="w">⚠ 0 Avisos</span></div>
+    <ul class="cplist"><li>Existe <code>Data/{{ctx}}.cs</code> com um <code>DbSet</code> para cada uma das quatro classes.</li><li>O <code>appsettings.json</code> tem a secção <code>ConnectionStrings</code> com a chave <code>"{{ctx}}"</code>.</li><li>Compila com 0 erros e a aplicação continua a abrir (<kbd>F5</kbd>).</li></ul>
+    <div class="cpb"><button type="button" class="cpsim">Sim, tenho isto</button><button type="button" class="cpnao" aria-expanded="false">Não, está diferente</button></div>
+    <div class="cpajuda" hidden><b>Experimenta por esta ordem:</b><ol><li>Erro em <code>DbContext</code> ou <code>UseSqlServer</code>: faltam os <code>using</code> no topo do ficheiro. Vê <a href="#erros" data-erro="e-cs0246">CS0246</a>.</li><li>A aplicação deixou de arrancar depois de mexeres no <code>appsettings.json</code>: falta uma vírgula. Vê <a href="#erros" data-erro="e-json">o erro de JSON</a>.</li><li>Confirma que o bloco <code>AddDbContext</code> está <b>antes</b> de <code>var app = builder.Build();</code>.</li></ol><p class="cpfim">Se continuar diferente, mostra ao professor o ecrã e a mensagem de erro completa.</p></div>
+  </div>
 <div class="tabs tniveis">
   <div role="tablist"><button role="tab">Nível 1 · Base</button><button role="tab">Nível 2 · Intermédio</button><button role="tab">Nível 3 · Desafio</button></div>
   <div role="tabpanel">
@@ -1362,6 +1484,22 @@ dotnet ef database update</script>
     <p class="exp"><code>Add-Migration</code> só gera código. É o <code>Update-Database</code> que aplica esse código à base de dados.</p>
   </div>
 
+  <div class="cp" data-cp="migracoes">
+    <div class="cphd"><span class="cpico" aria-hidden="true">✓</span><div><b>Ponto de verificação</b><span>Antes de passares às tarefas, confirma que tens isto.</span></div><span class="cpok">Confirmado</span></div>
+    <div class="saida" aria-label="Console do Gerenciador de Pacotes"><div class="shd">Console do Gerenciador de Pacotes</div><pre>PM&gt; Add-Migration InitialCreate
+Build started...
+<b>Build succeeded.</b>
+To undo this action, use Remove-Migration.
+PM&gt; Update-Database
+Build started...
+<b>Build succeeded.</b>
+…
+Applying migration '2026…_InitialCreate'.
+<b>Done.</b></pre></div><div class="arvm" aria-label="Pesquisador de Objetos do SQL Server"><div>▾ (localdb)\MSSQLLocalDB</div><div class="i1">▾ Bancos de Dados › {{proj}}</div><div class="i2">▾ Tabelas</div><div class="i3">dbo.__EFMigrationsHistory</div><div class="i3">dbo.{{A.cs}}</div><div class="i3">dbo.{{B.cs}}</div><div class="i3">dbo.{{C.cs}}</div><div class="i3">dbo.{{D.cs}}</div></div>
+    <ul class="cplist"><li>A consola termina com <b>Done.</b> e sem texto a vermelho.</li><li>No Pesquisador de Objetos estão as cinco tabelas (se não aparecerem, clica em Atualizar).</li><li>Existe a pasta <code>Migrations</code> no projeto.</li></ul>
+    <div class="cpb"><button type="button" class="cpsim">Sim, tenho isto</button><button type="button" class="cpnao" aria-expanded="false">Não, está diferente</button></div>
+    <div class="cpajuda" hidden><b>Experimenta por esta ordem:</b><ol><li>Se aparece <b>Build failed</b>, o projeto tem erros de compilação. Corrige-os primeiro. Vê <a href="#erros" data-erro="e-buildfailed">Build failed</a>.</li><li>Se aparece <i>No DbContext was found</i> ou <i>Unable to create a 'DbContext'</i>, revê o capítulo 9. Vê <a href="#erros" data-erro="e-nodbcontext">No DbContext</a> e <a href="#erros" data-erro="e-unablecreate">Unable to create</a>.</li><li>Se aparece <i>A network-related or instance-specific error</i>, o problema está na connection string. Vê <a href="#erros" data-erro="e-network">este erro</a>.</li><li>Se aparece <i>"Add-Migration" não é reconhecido</i>, falta o pacote Tools. Vê <a href="#erros" data-erro="e-addmig">este erro</a>.</li></ol><p class="cpfim">Se continuar diferente, mostra ao professor o ecrã e a mensagem de erro completa.</p></div>
+  </div>
 <div class="tabs tniveis">
   <div role="tablist"><button role="tab">Nível 1 · Base</button><button role="tab">Nível 2 · Intermédio</button><button role="tab">Nível 3 · Desafio</button></div>
   <div role="tabpanel">
@@ -1443,6 +1581,13 @@ dotnet ef database update</script>
     <p class="exp">O scaffolding funciona em qualquer ordem. A ordem importa ao testar: a lista de {{B.p}} no formulário de {{A.s}} só tem opções se já houver {{B.p}}.</p>
   </div>
 
+  <div class="cp" data-cp="crud">
+    <div class="cphd"><span class="cpico" aria-hidden="true">✓</span><div><b>Ponto de verificação</b><span>Antes de passares às tarefas, confirma que tens isto.</span></div><span class="cpok">Confirmado</span></div>
+    <div class="browser mini" aria-label="Exemplo do que deves ver no navegador"><div class="bar"><i></i><i></i><i></i><span class="url">https://localhost:7xxx/{{B.cs}}</span></div><div class="nav"><b>{{app}}</b><span>Início</span><span>Sobre</span></div><div class="body"><div style="font-size:24px;margin-bottom:6px">Index</div><p style="margin:0 0 8px"><span class="lnk">Create New</span></p><table><thead><tr><th>Nome</th><th>…</th><th></th></tr></thead><tbody><tr><td colspan="3" style="color:#6c757d">(ainda sem registos)</td></tr></tbody></table></div></div>
+    <ul class="cplist"><li>Em <code>Pages</code> há quatro pastas novas ({{B.cs}}, {{D.cs}}, {{A.cs}}, {{C.cs}}), cada uma com Index, Create, Details, Edit e Delete.</li><li>Ao escreveres <code>/{{B.cs}}</code> no fim do endereço, abre a página <b>Index</b> com a ligação <b>Create New</b>.</li><li>Ainda não há registos: é normal.</li></ul>
+    <div class="cpb"><button type="button" class="cpsim">Sim, tenho isto</button><button type="button" class="cpnao" aria-expanded="false">Não, está diferente</button></div>
+    <div class="cpajuda" hidden><b>Experimenta por esta ordem:</b><ol><li>Se o scaffolding deu erro de versão, confirma que todos os pacotes estão em 10.0.x. Vê <a href="#erros" data-erro="e-scaffold">este erro</a>.</li><li>Se o endereço dá "página não encontrada" (404), confirma o nome da pasta: tem de ser exatamente <code>{{B.cs}}</code>.</li><li>Se aparece <i>Cannot open database</i> ou <i>Login failed</i>, a base de dados não foi criada. Vê <a href="#erros" data-erro="e-login">este erro</a>.</li></ol><p class="cpfim">Se continuar diferente, mostra ao professor o ecrã e a mensagem de erro completa.</p></div>
+  </div>
 <div class="tabs tniveis">
   <div role="tablist"><button role="tab">Nível 1 · Base</button><button role="tab">Nível 2 · Intermédio</button><button role="tab">Nível 3 · Desafio</button></div>
   <div role="tabpanel">
@@ -1519,6 +1664,13 @@ ViewData["{{B.c}}Id"] = new SelectList(_context.{{B.cs}}, "Id", "Nome");</script
     <p class="exp">O 2.º argumento é o valor enviado no formulário (o Id); o 3.º é só o texto que o utilizador vê.</p>
   </div>
 
+  <div class="cp" data-cp="ajustes">
+    <div class="cphd"><span class="cpico" aria-hidden="true">✓</span><div><b>Ponto de verificação</b><span>Antes de passares às tarefas, confirma que tens isto.</span></div><span class="cpok">Confirmado</span></div>
+    <div class="browser mini" aria-label="Exemplo do que deves ver no navegador"><div class="bar"><i></i><i></i><i></i><span class="url">https://localhost:7xxx/{{A.cs}}</span></div><div class="nav"><b>{{app}}</b><span>Início</span><span>Sobre</span><span class="on">{{A.menu}}</span><span>{{B.P}}</span><span>{{D.P}}</span><span>{{C.P}}</span></div><div class="body"><div style="font-size:22px;margin-bottom:6px">Index</div><table><thead><tr><th>Nome</th><th>…</th><th>{{B.S}}</th></tr></thead><tbody><tr><td>…</td><td>…</td><td><b>um nome, não um número</b></td></tr></tbody></table></div></div>
+    <ul class="cplist"><li>As quatro entradas do menu abrem as listas certas.</li><li>No formulário Create de {{A.p}}, a lista pendente mostra <b>nomes</b> de {{B.p}}.</li><li>Na lista de {{A.p}}, a coluna {{B.S}} mostra o nome, não o número.</li></ul>
+    <div class="cpb"><button type="button" class="cpsim">Sim, tenho isto</button><button type="button" class="cpnao" aria-expanded="false">Não, está diferente</button></div>
+    <div class="cpajuda" hidden><b>Experimenta por esta ordem:</b><ol><li>Se o menu não muda de página, o <code>asp-page</code> está mal escrito. Vê <a href="#erros" data-erro="e-menu">este erro</a>.</li><li>Se ainda aparecem números, falta trocar <code>"Id"</code> por <code>"Nome"</code> numa das linhas <code>SelectList</code>. Vê <a href="#erros" data-erro="e-numeros">este erro</a>.</li><li>Se aparece <i>Object reference not set to an instance of an object</i>, vê <a href="#erros" data-erro="e-null">este erro</a>.</li></ol><p class="cpfim">Se continuar diferente, mostra ao professor o ecrã e a mensagem de erro completa.</p></div>
+  </div>
 <div class="tabs tniveis">
   <div role="tablist"><button role="tab">Nível 1 · Base</button><button role="tab">Nível 2 · Intermédio</button><button role="tab">Nível 3 · Desafio</button></div>
   <div role="tabpanel">
@@ -1565,6 +1717,7 @@ ViewData["{{B.c}}Id"] = new SelectList(_context.{{B.cs}}, "Id", "Nome");</script
 
   <div class="nota erro"><b>Eliminação em cascata</b><p>Ao eliminar {{B.um}} {{B.s}}, o EF Core elimina também {{A.os}} {{A.p}} e {{C.os}} {{C.p}} {{B.desse}} {{B.s}}. É o comportamento por omissão quando a chave estrangeira é obrigatória (<code>int {{B.c}}Id</code>). Para a turma discutir: é isto que {{local.uma}} quer? No capítulo de extras vês como impedir.</p></div>
 
+<div class="opc">
   <h3>Dados de exemplo automáticos (opcional)</h3>
   <p>Para não teres de inserir dados à mão sempre que recrias a base de dados, podes criar uma classe que os insere ao arrancar, só se a base de dados estiver vazia.</p>
   <ol class="passos">
@@ -1580,6 +1733,14 @@ ViewData["{{B.c}}Id"] = new SelectList(_context.{{B.cs}}, "Id", "Nome");</script
   </ol>
   <div class="conf">Dados de exemplo fictícios ou ilustrativos (nomes, números): ajustar se necessário.</div>
 
+  </div>
+  <div class="cp" data-cp="testar">
+    <div class="cphd"><span class="cpico" aria-hidden="true">✓</span><div><b>Ponto de verificação</b><span>Antes de passares às tarefas, confirma que tens isto.</span></div><span class="cpok">Confirmado</span></div>
+    
+    <ul class="cplist"><li>Criaste registos nas quatro listas e eles continuam lá depois de parar e voltar a executar a aplicação.</li><li>Ao escrever um email inválido aparece uma mensagem de validação a vermelho.</li><li>Editar, ver detalhes e eliminar funcionam.</li></ul>
+    <div class="cpb"><button type="button" class="cpsim">Sim, tenho isto</button><button type="button" class="cpnao" aria-expanded="false">Não, está diferente</button></div>
+    <div class="cpajuda" hidden><b>Experimenta por esta ordem:</b><ol><li>Se o Create não grava e não mostra erro, vê <a href="#erros" data-erro="e-create">este erro</a>.</li><li>Se os dados desaparecem ao voltar a executar, confirma que não tens <code>Drop-Database</code> ou <code>EnsureDeleted</code> no código.</li><li>Se aparece <i>Invalid column name</i> ou <i>pending changes</i>, alteraste um modelo sem criar migração. Vê <a href="#erros" data-erro="e-pending">este erro</a>.</li></ol><p class="cpfim">Se continuar diferente, mostra ao professor o ecrã e a mensagem de erro completa.</p></div>
+  </div>
 <div class="tabs tniveis">
   <div role="tablist"><button role="tab">Nível 1 · Base</button><button role="tab">Nível 2 · Intermédio</button><button role="tab">Nível 3 · Desafio</button></div>
   <div role="tabpanel">
@@ -1607,13 +1768,13 @@ ViewData["{{B.c}}Id"] = new SelectList(_context.{{B.cs}}, "Id", "Nome");</script
 </section>
 
 <!-- ============ 14. EXTRAS ============ -->
-<section class="cap" id="extras" data-titulo="Extras e desafios" data-parte="Parte 3 · Ir mais longe">
+<section class="cap" id="extras" data-titulo="Extras e desafios" data-parte="Parte 3 · Ir mais longe" data-opcional="1">
   <p class="kicker">Capítulo 14 · Opcional</p>
   <h2 class="t">Extras e desafios</h2>
   <p class="lead">Para quem terminou. Cada desafio é independente: escolhe pela ordem que quiseres.</p>
 
   <div class="tabs">
-    <div role="tablist"><button role="tab">A. Pesquisa</button><button role="tab">B. Impedir cascata</button><button role="tab">C. {{J.P}} (N-N)</button><button role="tab">D. Traduzir páginas</button></div>
+    <div role="tablist"><button role="tab">A. Pesquisa</button><button role="tab">B. Impedir cascata</button><button role="tab" class="nn">C. {{J.P}} (N-N)</button><button role="tab">D. Traduzir páginas</button></div>
 
     <div role="tabpanel">
       <h3>A. Pesquisar {{A.p}} pelo nome</h3>
@@ -1750,55 +1911,166 @@ protected override void OnModelCreating(ModelBuilder modelBuilder)
 <section class="cap" id="erros" data-titulo="Erros comuns" data-parte="Apoio">
   <p class="kicker">Apoio</p>
   <h2 class="t">Erros comuns e como resolver</h2>
-  <p class="lead">Procura pela mensagem que aparece no Visual Studio ou no navegador. Escreve uma palavra da mensagem para filtrar.</p>
-  <input class="filtro" id="filtroErros" type="search" placeholder="Ex.: migration, network, versão" aria-label="Filtrar erros">
+  <p class="lead">Um erro não quer dizer que fizeste tudo mal. Quase sempre é uma letra, um ponto e vírgula ou um passo saltado. Cada erro abaixo explica o que significa e o que fazer, por ordem.</p>
+  <div class="nota ok"><b>Como ler um erro, em quatro passos</b><ol class="ler">
+    <li>Abre a <b>Lista de Erros</b> (menu Exibir › Lista de Erros).</li>
+    <li>Lê só o <b>primeiro</b> erro. Os outros são muitas vezes consequência dele.</li>
+    <li>Faz <b>duplo clique</b> no erro: o Visual Studio abre o ficheiro na linha certa.</li>
+    <li>Escreve aqui em baixo o <b>código</b> do erro (por exemplo <code>CS0246</code>) ou uma palavra da mensagem.</li>
+  </ol></div>
+  <input class="filtro" id="filtroErros" type="search" placeholder="Ex.: CS0246, migration, login, versão" aria-label="Filtrar erros">
   <div id="listaErros">
-    <details class="err"><summary>"Add-Migration" não é reconhecido</summary><div class="in">
-      <p class="sint">The term 'Add-Migration' is not recognized as the name of a cmdlet…</p>
-      <p><b>Causa:</b> falta o pacote <code>Microsoft.EntityFrameworkCore.Tools</code>, ou o Visual Studio ainda não o carregou.</p>
-      <p><b>Solução:</b> instala o pacote (capítulo 7) com a mesma versão do SqlServer. Se já estiver instalado, fecha e volta a abrir o Visual Studio.</p></div></details>
-    <details class="err"><summary>Pacote incompatível com net10.0 (versão 11)</summary><div class="in">
+  <div class="grupo"><h3>Ao compilar (Lista de Erros)</h3>
+    <details class="err" id="e-cs1002"><summary><span class="cod">CS1002</span>Falta um ponto e vírgula</summary><div class="in">
+      <p class="sint">CS1002: ; esperado  (em inglês: ; expected)</p>
+      <p class="sig"><b>O que significa:</b> O C# precisa de <code>;</code> no fim de cada instrução. O compilador aponta a linha onde reparou na falta, que às vezes é a seguinte.</p>
+      <div class="fazer"><b>O que fazer:</b><ol><li>Faz duplo clique no erro: o Visual Studio leva-te à linha.</li><li>Procura o <code>;</code> em falta no fim dessa linha ou da linha de cima.</li><li>Compila de novo (<kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>B</kbd>).</li></ol></div>
+      </div></details>
+    <details class="err" id="e-cs0246"><summary><span class="cod">CS0246</span>Um tipo ou namespace não foi encontrado</summary><div class="in">
+      <p class="sint">CS0246: O nome do tipo ou do namespace "DbContext" não pode ser encontrado (está faltando uma diretiva using…?)</p>
+      <p class="sig"><b>O que significa:</b> Estás a usar uma classe (por exemplo <code>DbContext</code>, <code>{{A.c}}</code> ou <code>{{ctx}}</code>) que o ficheiro não "conhece": falta o <code>using</code> no topo, o nome está mal escrito, ou falta instalar um pacote.</p>
+      <div class="fazer"><b>O que fazer:</b><ol><li>Confirma a escrita, com maiúsculas e minúsculas: <code>{{A.c}}</code> não é <code>{{A.s}}</code>.</li><li>Clica na palavra sublinhada e carrega em <kbd>Ctrl</kbd> + <kbd>.</kbd>: o Visual Studio propõe o <code>using</code> certo. Escolhe a opção que começa por <code>using</code>.</li><li>Se a classe é <code>DbContext</code> ou <code>UseSqlServer</code>, confirma que os pacotes do capítulo 7 estão instalados.</li><li>Os teus <code>using</code> devem ser <code>{{proj}}.Models</code> e <code>{{proj}}.Data</code>, com o nome exato do projeto.</li></ol></div>
+      <p class="onde">Capítulo relacionado: <a href="#modelos">8. Criar os modelos</a>, <a href="#contexto">9. DbContext e ligação</a></p></div></details>
+    <details class="err" id="e-cs0103"><summary><span class="cod">CS0103</span>Um nome não existe no contexto atual</summary><div class="in">
+      <p class="sint">CS0103: O nome "builder" não existe no contexto atual</p>
+      <p class="sig"><b>O que significa:</b> Usaste uma variável ou nome que não foi criado antes, ou que foi criado noutra parte do código. Acontece muito ao colar código no sítio errado.</p>
+      <div class="fazer"><b>O que fazer:</b><ol><li>Vê onde colaste o código: o bloco <code>AddDbContext</code> tem de ficar entre <code>var builder = …</code> e <code>var app = builder.Build();</code>.</li><li>Confirma a escrita do nome (maiúsculas/minúsculas).</li></ol></div>
+      <p class="onde">Capítulo relacionado: <a href="#contexto">9. DbContext e ligação</a></p></div></details>
+    <details class="err" id="e-cs1061"><summary><span class="cod">CS1061</span>A classe não tem essa propriedade</summary><div class="in">
+      <p class="sint">CS1061: "{{A.c}}" não contém uma definição para "nome"…</p>
+      <p class="sig"><b>O que significa:</b> Estás a pedir uma propriedade que a classe não tem. Quase sempre é uma diferença de maiúsculas: no C#, <code>nome</code> e <code>Nome</code> são coisas diferentes.</p>
+      <div class="fazer"><b>O que fazer:</b><ol><li>Abre a classe em <code>Models</code> e copia o nome exato da propriedade.</li><li>Se a propriedade não existe e devia existir, acrescenta-a ao modelo e cria uma migração nova.</li></ol></div>
+      <p class="onde">Capítulo relacionado: <a href="#modelos">8. Criar os modelos</a></p></div></details>
+    <details class="err" id="e-model"><summary><span class="cod">@model</span>Erro com @model ou IndexModel numa página</summary><div class="in">
+      <p class="sint">CS0246: O nome do tipo ou do namespace "IndexModel" não pode ser encontrado</p>
+      <p class="sig"><b>O que significa:</b> Cada <code>.cshtml</code> está ligado à classe do seu <code>.cshtml.cs</code> pela linha <code>@model</code>. Se apagaste essa linha, mudaste o nome da classe, ou copiaste a página de outra pasta, a ligação parte-se.</p>
+      <div class="fazer"><b>O que fazer:</b><ol><li>As duas primeiras linhas de uma página são <code>@page</code> e <code>@model NomeDaClasse</code>. Não as apagues.</li><li>Abre o <code>.cshtml.cs</code> da mesma página e confirma o nome depois de <code>public class</code>: tem de ser igual ao do <code>@model</code>.</li><li>Se copiaste uma página de outra pasta, confirma também o <code>namespace</code> no <code>.cshtml.cs</code>.</li></ol></div>
+      <p class="onde">Capítulo relacionado: <a href="#entrada">5. Página de entrada</a>, <a href="#razor">3. Como funciona uma Razor Page</a></p></div></details>
+  </div>
+  <div class="grupo"><h3>Ao instalar pacotes e criar a base de dados</h3>
+    <details class="err" id="e-nu1202"><summary><span class="cod">NU1202</span>Pacote incompatível com net10.0 (versão 11)</summary><div class="in">
       <p class="sint">NU1202: Package Microsoft.EntityFrameworkCore… 11.0.0 is not compatible with net10.0</p>
-      <p><b>Causa:</b> instalaste a versão 11 num projeto .NET 10.</p>
-      <p><b>Solução:</b> no gestor de pacotes, desinstala o pacote e volta a instalar escolhendo a última 10.0.x. Todos os pacotes EF Core devem ter a mesma versão.</p></div></details>
-    <details class="err"><summary>"A network-related or instance-specific error"</summary><div class="in">
-      <p class="sint">A network-related or instance-specific error occurred while establishing a connection to SQL Server…</p>
-      <p><b>Causa:</b> connection string mal escrita (por exemplo, só uma barra em <code>(localdb)\\mssqllocaldb</code>) ou LocalDB não instalado.</p>
-      <p><b>Solução:</b> compara a connection string com a do capítulo 9. Numa linha de comandos, <code>sqllocaldb info</code> deve listar <code>MSSQLLocalDB</code>; se não listar, instala a carga de trabalho do capítulo 1.</p></div></details>
-    <details class="err"><summary>"The ConnectionString property has not been initialized"</summary><div class="in">
-      <p><b>Causa:</b> o nome em <code>GetConnectionString("...")</code> não existe no <code>appsettings.json</code>.</p>
-      <p><b>Solução:</b> usa exatamente o mesmo nome nos dois ficheiros (<code>{{ctx}}</code>).</p></div></details>
-    <details class="err"><summary>"Unable to resolve service for type EscolaContext"</summary><div class="in">
-      <p><b>Causa:</b> faltou registar o contexto em <code>Program.cs</code>, ou o registo está depois de <code>builder.Build()</code>.</p>
-      <p><b>Solução:</b> confirma o bloco <code>AddDbContext</code> do capítulo 9, antes de <code>var app = builder.Build();</code>.</p></div></details>
-    <details class="err"><summary>A aplicação não arranca depois de mexer no appsettings.json</summary><div class="in">
-      <p class="sint">Could not parse the JSON file… / FormatException</p>
-      <p><b>Causa:</b> JSON inválido: quase sempre uma vírgula em falta antes de <code>"ConnectionStrings"</code> ou uma chaveta a mais.</p>
-      <p><b>Solução:</b> o Visual Studio sublinha o erro a vermelho no ficheiro. Compara com o exemplo do capítulo 9.</p></div></details>
-    <details class="err"><summary>"There is already an object named '{{B.P}}' in the database"</summary><div class="in">
-      <p><b>Causa:</b> a base de dados já tinha as tabelas (criadas antes sem migrações, ou noutra tentativa) e a migração tenta criá-las de novo.</p>
-      <p><b>Solução (perde os dados de teste):</b> na consola, <code>Drop-Database</code>, confirma, e depois <code>Update-Database</code>.</p></div></details>
-    <details class="err"><summary>O formulário Create não grava e não mostra erro</summary><div class="in">
-      <p><b>Causa:</b> a validação falhou num campo que não aparece no formulário. O caso típico: a propriedade de navegação <code>{{B.c}}</code> sem <code>?</code>, que passa a ser obrigatória.</p>
-      <p><b>Solução:</b> confirma que escreveste <code>public {{B.c}}? {{B.c}} { get; set; }</code> (com <code>?</code>), tal como no capítulo 8. Se mudaste o modelo, cria uma nova migração.</p></div></details>
-    <details class="err"><summary>As listas pendentes mostram números em vez de nomes</summary><div class="in">
-      <p><b>Solução:</b> troca o 3.º argumento de <code>SelectList</code> de <code>"Id"</code> para <code>"Nome"</code> em Create e Edit (capítulo 12).</p></div></details>
-    <details class="err"><summary>Alterei um modelo e a página dá erro de coluna inválida</summary><div class="in">
-      <p class="sint">Invalid column name 'Telefone'.</p>
-      <p><b>Causa:</b> o modelo mudou mas a base de dados não.</p>
-      <p><b>Solução:</b> <code>Add-Migration NomeDescritivo</code> e <code>Update-Database</code>.</p></div></details>
-    <details class="err"><summary>"may cause cycles or multiple cascade paths"</summary><div class="in">
+      <p class="sig"><b>O que significa:</b> O pacote é para o .NET 11, mas o teu projeto é .NET 10. A versão principal tem de ser igual.</p>
+      <div class="fazer"><b>O que fazer:</b><ol><li>No gestor de pacotes, desinstala o pacote.</li><li>Instala de novo escolhendo a última versão 10.0.x na lista.</li><li>Confirma que todos os pacotes EF Core ficam com a mesma versão.</li></ol></div>
+      <p class="onde">Capítulo relacionado: <a href="#nuget">7. Instalar os pacotes NuGet</a></p></div></details>
+    <details class="err" id="e-addmig"><summary>"Add-Migration" não é reconhecido</summary><div class="in">
+      <p class="sint">The term 'Add-Migration' is not recognized as the name of a cmdlet…</p>
+      <p class="sig"><b>O que significa:</b> A consola não conhece o comando porque falta o pacote que o traz.</p>
+      <div class="fazer"><b>O que fazer:</b><ol><li>Instala <code>Microsoft.EntityFrameworkCore.Tools</code> (capítulo 7), com a mesma versão do SqlServer.</li><li>Se já está instalado, fecha e volta a abrir o Visual Studio.</li></ol></div>
+      <p class="onde">Capítulo relacionado: <a href="#nuget">7. Instalar os pacotes NuGet</a></p></div></details>
+    <details class="err" id="e-buildfailed"><summary>Build failed na consola</summary><div class="in">
+      <p class="sint">Build started... Build failed.</p>
+      <p class="sig"><b>O que significa:</b> Antes de criar uma migração, o EF Core compila o projeto. Se o projeto tem erros, pára aqui. O problema não é a migração: é o código.</p>
+      <div class="fazer"><b>O que fazer:</b><ol><li>Abre a Lista de Erros (Exibir › Lista de Erros) e corrige os erros, começando pelo primeiro.</li><li>Compila (<kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>B</kbd>) até ter 0 erros.</li><li>Só depois repete o comando na consola.</li></ol></div>
+      <p class="onde">Capítulo relacionado: <a href="#modelos">8. Criar os modelos</a></p></div></details>
+    <details class="err" id="e-nodbcontext"><summary>No DbContext was found</summary><div class="in">
+      <p class="sint">No DbContext was found in assembly '{{proj}}'. Ensure that you're using the correct assembly…</p>
+      <p class="sig"><b>O que significa:</b> O EF Core procurou uma classe que herde de <code>DbContext</code> e não encontrou nenhuma.</p>
+      <div class="fazer"><b>O que fazer:</b><ol><li>Confirma que <code>Data/{{ctx}}.cs</code> existe e está gravado.</li><li>Confirma a primeira linha da classe: <code>public class {{ctx}} : DbContext</code>.</li><li>Na consola, confirma que o <b>Projeto padrão</b> (lista no topo da consola) é {{proj}}.</li></ol></div>
+      <p class="onde">Capítulo relacionado: <a href="#contexto">9. DbContext e ligação</a></p></div></details>
+    <details class="err" id="e-unablecreate"><summary>Unable to create a 'DbContext'</summary><div class="in">
+      <p class="sint">Unable to create a 'DbContext' of type '{{ctx}}'. The exception 'Unable to resolve service for type…DbContextOptions…' was thrown…</p>
+      <p class="sig"><b>O que significa:</b> O EF Core encontrou o contexto mas não o consegue criar, porque não sabe que base de dados usar.</p>
+      <div class="fazer"><b>O que fazer:</b><ol><li>Em <code>Program.cs</code>, confirma o bloco <code>builder.Services.AddDbContext&lt;{{ctx}}&gt;(…)</code>, antes de <code>builder.Build()</code>.</li><li>No contexto, confirma o construtor que recebe <code>DbContextOptions&lt;{{ctx}}&gt; options</code>.</li></ol></div>
+      <p class="onde">Capítulo relacionado: <a href="#contexto">9. DbContext e ligação</a></p></div></details>
+    <details class="err" id="e-pending"><summary>Alterei um modelo e aparece "pending changes" ou "Invalid column name"</summary><div class="in">
+      <p class="sint">The model for context '{{ctx}}' has pending changes. Add a new migration before updating the database.<br>Invalid column name 'Telefone'.</p>
+      <p class="sig"><b>O que significa:</b> Mudaste uma classe em <code>Models</code>, mas a base de dados ainda tem a estrutura antiga. Falta uma migração nova.</p>
+      <div class="fazer"><b>O que fazer:</b><ol><li>Na consola: <code>Add-Migration NomeDescritivo</code> (por exemplo <code>Add-Migration TelefoneEstudante</code>).</li><li>Depois: <code>Update-Database</code>.</li><li>Não apagues nem edites migrações antigas.</li></ol></div>
+      <p class="onde">Capítulo relacionado: <a href="#migracoes">10. Criar a base de dados</a></p></div></details>
+    <details class="err" id="e-jaexiste"><summary>"There is already an object named… in the database"</summary><div class="in">
+      <p class="sint">There is already an object named '{{B.P}}' in the database.</p>
+      <p class="sig"><b>O que significa:</b> A base de dados já tem as tabelas (de uma tentativa anterior) e a migração tenta criá-las outra vez.</p>
+      <div class="fazer"><b>O que fazer:</b><ol><li>Atenção: isto apaga os dados de teste. Na consola, <code>Drop-Database</code> e confirma.</li><li>Depois, <code>Update-Database</code>.</li></ol></div>
+      <p class="onde">Capítulo relacionado: <a href="#migracoes">10. Criar a base de dados</a></p></div></details>
+    <details class="err" id="e-cascata"><summary>"may cause cycles or multiple cascade paths"</summary><div class="in">
       <p class="sint">Introducing FOREIGN KEY constraint … may cause cycles or multiple cascade paths.</p>
-      <p><b>Causa:</b> há dois caminhos de eliminação em cascata até à mesma tabela (acontece no desafio N-N).</p>
-      <p><b>Solução:</b> configura uma das relações com <code>OnDelete(DeleteBehavior.Restrict)</code> (capítulo 14, desafio C) e cria nova migração. Se a migração falhada já existir, remove-a primeiro com <code>Remove-Migration</code>.</p></div></details>
-    <details class="err"><summary>Erro de versão ao fazer o scaffolding</summary><div class="in">
-      <p><b>Causa:</b> o pacote de scaffolding ou outro pacote EF Core ficou numa versão diferente.</p>
-      <p><b>Solução:</b> em Dependências › Pacotes, confirma que todos os pacotes Microsoft.EntityFrameworkCore.* e o CodeGeneration.Design estão em versões 10.0.x.</p></div></details>
-    <details class="err"><summary>O navegador diz que a ligação não é segura</summary><div class="in">
-      <p><b>Causa:</b> o certificado de desenvolvimento HTTPS não foi aceite.</p>
-      <p><b>Solução:</b> numa linha de comandos, <code>dotnet dev-certs https --trust</code> e aceita. Depois fecha e abre o navegador.</p></div></details>
+      <p class="sig"><b>O que significa:</b> Só acontece no desafio N-N: há dois caminhos de eliminação em cascata até à mesma tabela, e o SQL Server não deixa.</p>
+      <div class="fazer"><b>O que fazer:</b><ol><li>Configura uma das relações com <code>OnDelete(DeleteBehavior.Restrict)</code> (capítulo 14, desafio C).</li><li>Remove a migração falhada com <code>Remove-Migration</code> e cria-a de novo.</li></ol></div>
+      <p class="onde">Capítulo relacionado: <a href="#extras">14. Extras e desafios</a></p></div></details>
+    <details class="err" id="e-scaffold"><summary>Erro de versão ao fazer o scaffolding</summary><div class="in">
+      
+      <p class="sig"><b>O que significa:</b> O pacote de scaffolding, instalado automaticamente, ficou numa versão diferente dos outros.</p>
+      <div class="fazer"><b>O que fazer:</b><ol><li>Em Dependências › Pacotes, confirma que todos os pacotes <code>Microsoft.EntityFrameworkCore.*</code> e o <code>CodeGeneration.Design</code> estão em 10.0.x.</li><li>Corrige o que estiver em 11.x e repete o scaffolding.</li></ol></div>
+      <p class="onde">Capítulo relacionado: <a href="#crud">11. Gerar as páginas CRUD</a></p></div></details>
+  </div>
+  <div class="grupo"><h3>Ao executar a aplicação</h3>
+    <details class="err" id="e-network"><summary>"A network-related or instance-specific error"</summary><div class="in">
+      <p class="sint">A network-related or instance-specific error occurred while establishing a connection to SQL Server…</p>
+      <p class="sig"><b>O que significa:</b> A aplicação não encontrou o servidor de base de dados. Quase sempre a connection string está mal escrita.</p>
+      <div class="fazer"><b>O que fazer:</b><ol><li>Compara a connection string com a do capítulo 9, letra a letra. Em JSON, a barra escreve-se duas vezes: <code>(localdb)\\mssqllocaldb</code>.</li><li>Numa linha de comandos, <code>sqllocaldb info</code> deve mostrar <code>MSSQLLocalDB</code>. Se não mostrar, o LocalDB não está instalado (capítulo 1).</li></ol></div>
+      <p class="onde">Capítulo relacionado: <a href="#contexto">9. DbContext e ligação</a></p></div></details>
+    <details class="err" id="e-login"><summary>"Cannot open database" ou "Login failed for user"</summary><div class="in">
+      <p class="sint">Cannot open database "{{proj}}" requested by the login. The login failed. Login failed for user 'PC\aluno'.</p>
+      <p class="sig"><b>O que significa:</b> O servidor existe, mas a base de dados com esse nome não. Ou ainda não correste <code>Update-Database</code>, ou o nome em <code>Database=</code> é diferente.</p>
+      <div class="fazer"><b>O que fazer:</b><ol><li>Na consola, corre <code>Update-Database</code>.</li><li>Confirma que o nome depois de <code>Database=</code> no <code>appsettings.json</code> é o que aparece no Pesquisador de Objetos.</li></ol></div>
+      <p class="onde">Capítulo relacionado: <a href="#migracoes">10. Criar a base de dados</a></p></div></details>
+    <details class="err" id="e-invobj"><summary>"Invalid object name"</summary><div class="in">
+      <p class="sint">Invalid object name '{{A.cs}}'.</p>
+      <p class="sig"><b>O que significa:</b> A base de dados existe, mas não tem essa tabela. As migrações não foram aplicadas, ou mudaste o nome de um <code>DbSet</code>.</p>
+      <div class="fazer"><b>O que fazer:</b><ol><li>Corre <code>Update-Database</code>.</li><li>Se mudaste o nome de um <code>DbSet</code>, cria uma migração nova e aplica-a.</li></ol></div>
+      <p class="onde">Capítulo relacionado: <a href="#migracoes">10. Criar a base de dados</a></p></div></details>
+    <details class="err" id="e-connstr"><summary>"The ConnectionString property has not been initialized"</summary><div class="in">
+      
+      <p class="sig"><b>O que significa:</b> A aplicação procurou a connection string pelo nome e não a encontrou.</p>
+      <div class="fazer"><b>O que fazer:</b><ol><li>Usa exatamente o mesmo nome em <code>GetConnectionString("{{ctx}}")</code> e no <code>appsettings.json</code>.</li></ol></div>
+      <p class="onde">Capítulo relacionado: <a href="#contexto">9. DbContext e ligação</a></p></div></details>
+    <details class="err" id="e-resolve"><summary>"Unable to resolve service for type {{ctx}}"</summary><div class="in">
+      
+      <p class="sig"><b>O que significa:</b> Uma página pediu o contexto, mas ele não foi registado na aplicação.</p>
+      <div class="fazer"><b>O que fazer:</b><ol><li>Confirma o bloco <code>AddDbContext</code> em <code>Program.cs</code>, antes de <code>var app = builder.Build();</code>.</li></ol></div>
+      <p class="onde">Capítulo relacionado: <a href="#contexto">9. DbContext e ligação</a></p></div></details>
+    <details class="err" id="e-json"><summary>A aplicação não arranca depois de mexer no appsettings.json</summary><div class="in">
+      <p class="sint">Could not parse the JSON file… / FormatException</p>
+      <p class="sig"><b>O que significa:</b> O ficheiro JSON tem um erro de escrita: quase sempre uma vírgula em falta antes de <code>"ConnectionStrings"</code> ou uma chaveta a mais.</p>
+      <div class="fazer"><b>O que fazer:</b><ol><li>Abre o ficheiro: o Visual Studio sublinha o erro a vermelho.</li><li>Compara com o exemplo do capítulo 9.</li></ol></div>
+      <p class="onde">Capítulo relacionado: <a href="#contexto">9. DbContext e ligação</a></p></div></details>
+    <details class="err" id="e-porta"><summary>"address already in use"</summary><div class="in">
+      <p class="sint">Failed to bind to address https://127.0.0.1:7xxx: address already in use.</p>
+      <p class="sig"><b>O que significa:</b> A aplicação já está a correr (noutra janela, ou de uma execução anterior que não parou).</p>
+      <div class="fazer"><b>O que fazer:</b><ol><li>No Visual Studio, para a execução (<kbd>Shift</kbd> + <kbd>F5</kbd>).</li><li>Fecha janelas de consola da aplicação que tenham ficado abertas.</li><li>Executa de novo.</li></ol></div>
+      <p class="onde">Capítulo relacionado: <a href="#projeto">2. Criar o projeto</a></p></div></details>
+    <details class="err" id="e-https"><summary>O navegador diz que a ligação não é segura</summary><div class="in">
+      
+      <p class="sig"><b>O que significa:</b> O certificado de desenvolvimento HTTPS não foi aceite neste computador. Não é perigoso em <code>localhost</code>.</p>
+      <div class="fazer"><b>O que fazer:</b><ol><li>Numa linha de comandos: <code>dotnet dev-certs https --trust</code> e aceita.</li><li>Fecha e volta a abrir o navegador.</li></ol></div>
+      <p class="onde">Capítulo relacionado: <a href="#projeto">2. Criar o projeto</a></p></div></details>
+  </div>
+  <div class="grupo"><h3>Nas páginas e formulários</h3>
+    <details class="err" id="e-null"><summary>"Object reference not set to an instance of an object"</summary><div class="in">
+      <p class="sint">NullReferenceException: Object reference not set to an instance of an object.</p>
+      <p class="sig"><b>O que significa:</b> O código tentou usar algo que está vazio (<code>null</code>). Nas listas, costuma ser <code>item.{{B.c}}.Nome</code> quando o {{B.s}} não foi carregado.</p>
+      <div class="fazer"><b>O que fazer:</b><ol><li>Vê a linha indicada na página de erro.</li><li>Se é <code>item.{{B.c}}.Nome</code>, confirma que o <code>Index.cshtml.cs</code> tem <code>.Include({{A.v}} =&gt; {{A.v}}.{{B.c}})</code>.</li><li>Confirma que todos os registos têm {{B.um}} {{B.s}} escolhido.</li></ol></div>
+      <p class="onde">Capítulo relacionado: <a href="#ajustes">12. Ajustar páginas e menu</a></p></div></details>
+    <details class="err" id="e-create"><summary>O formulário Create não grava e não mostra erro</summary><div class="in">
+      
+      <p class="sig"><b>O que significa:</b> A validação falhou num campo que não aparece no formulário. O caso típico: a propriedade de navegação <code>{{B.c}}</code> sem <code>?</code>, que passa a ser obrigatória.</p>
+      <div class="fazer"><b>O que fazer:</b><ol><li>Confirma que escreveste <code>public {{B.c}}? {{B.c}} { get; set; }</code>, com <code>?</code>, como no capítulo 8.</li><li>Se mudaste o modelo, cria uma migração nova.</li></ol></div>
+      <p class="onde">Capítulo relacionado: <a href="#modelos">8. Criar os modelos</a></p></div></details>
+    <details class="err" id="e-numeros"><summary>As listas pendentes mostram números em vez de nomes</summary><div class="in">
+      
+      <p class="sig"><b>O que significa:</b> A lista mostra o que está no 3.º argumento de <code>SelectList</code>, e o scaffolding pôs lá <code>"Id"</code>.</p>
+      <div class="fazer"><b>O que fazer:</b><ol><li>Troca o 3.º argumento de <code>"Id"</code> para <code>"Nome"</code> em Create e Edit. A linha pode aparecer duas vezes no mesmo ficheiro.</li></ol></div>
+      <p class="onde">Capítulo relacionado: <a href="#ajustes">12. Ajustar páginas e menu</a></p></div></details>
+    <details class="err" id="e-menu"><summary>Clico no menu e a página não muda</summary><div class="in">
+      
+      <p class="sig"><b>O que significa:</b> O <code>asp-page</code> aponta para uma página que não existe. Quando isso acontece, a ligação fica vazia e não leva a lado nenhum, sem dar erro.</p>
+      <div class="fazer"><b>O que fazer:</b><ol><li>O valor tem de ser a pasta e a página, sem <code>.cshtml</code>: <code>/{{B.cs}}/Index</code>.</li><li>Confirma maiúsculas e minúsculas e o nome exato da pasta em <code>Pages</code>.</li></ol></div>
+      <p class="onde">Capítulo relacionado: <a href="#ajustes">12. Ajustar páginas e menu</a></p></div></details>
+    <details class="err" id="e-delete"><summary>Não consigo eliminar: "conflicted with the REFERENCE constraint"</summary><div class="in">
+      <p class="sint">DbUpdateException: The DELETE statement conflicted with the REFERENCE constraint…</p>
+      <p class="sig"><b>O que significa:</b> Estás a eliminar um registo de que outros dependem, e a relação foi configurada para não eliminar em cascata (desafios B e C).</p>
+      <div class="fazer"><b>O que fazer:</b><ol><li>Elimina primeiro os registos que dependem dele, ou</li><li>mostra uma mensagem ao utilizador em vez de deixar dar erro (desafio B do capítulo 14).</li></ol></div>
+      <p class="onde">Capítulo relacionado: <a href="#extras">14. Extras e desafios</a></p></div></details>
+    <details class="err" id="e-naoaparece"><summary>Alterei um ficheiro e não vejo a diferença no navegador</summary><div class="in">
+      
+      <p class="sig"><b>O que significa:</b> A aplicação ou o navegador ainda estão a usar a versão antiga.</p>
+      <div class="fazer"><b>O que fazer:</b><ol><li>Grava (<kbd>Ctrl</kbd> + <kbd>S</kbd>).</li><li>Para a aplicação (<kbd>Shift</kbd> + <kbd>F5</kbd>) e executa de novo (<kbd>F5</kbd>).</li><li>No navegador, recarrega com <kbd>Ctrl</kbd> + <kbd>F5</kbd>.</li></ol></div>
+      <p class="onde">Capítulo relacionado: <a href="#layout">4. Personalizar o layout</a></p></div></details>
+  </div>
   </div>
   <p id="semErros" hidden>Nenhum erro corresponde à pesquisa. Copia a mensagem completa e mostra-a ao professor.</p>
+  <div class="conf">Os textos dos erros CS0246, CS0103 e CS1061 estão no formato do Visual Studio em português do Brasil e podem variar ligeiramente. A pesquisa pelo código (CSxxxx) funciona sempre. A mensagem "pending changes" é a do EF Core 9 e 10.</div>
 </section>
 
 <!-- ============ 16. RECURSOS ============ -->
@@ -2155,7 +2427,7 @@ const TEMAS = {
   }
 };
 const GKEY = 'egp-guia-global';
-let GLOB = { tema: 'escola', prof: false, proj: false };
+let GLOB = { tema: 'escola', prof: false, proj: false, min: false };
 try { const g = JSON.parse(localStorage.getItem(GKEY)); if (g) Object.assign(GLOB, g); else { const v = JSON.parse(localStorage.getItem('egp-guia-v1')); if (v) { GLOB.prof = !!v.prof; GLOB.proj = !!v.proj; } } } catch (e) {}
 if (!TEMAS[GLOB.tema]) GLOB.tema = 'escola';
 const TEMA = GLOB.tema, T = TEMAS[TEMA];
@@ -2204,8 +2476,9 @@ for (const el of [document.querySelector('header.top'), document.getElementById(
 
 /* ---------- armazenamento (tolerante a falhas) ---------- */
 const KEY = TEMA === 'escola' ? 'egp-guia-v1' : 'egp-guia-v1-' + TEMA;
-let estado = { passos: {}, quiz: {}, tarefas: {}, valid: {} };
+let estado = { passos: {}, quiz: {}, tarefas: {}, valid: {}, cp: {} };
 try { const s = JSON.parse(localStorage.getItem(KEY)); if (s) estado = Object.assign(estado, s); } catch (e) {}
+if (!estado.cp || typeof estado.cp !== 'object') estado.cp = {};
 const grava = () => { try { localStorage.setItem(KEY, JSON.stringify(estado)); localStorage.setItem(GKEY, JSON.stringify(GLOB)); } catch (e) {} };
 
 const $ = (s, r = document) => r.querySelector(s);
@@ -2295,8 +2568,9 @@ caps.forEach(c => {
     });
   });
 });
+const foraMin = el => GLOB.min && !!el.closest('.opc, [data-nn]');
 function contagem(c) {
-  const lis = $$('ol.passos>li', c);
+  const lis = $$('ol.passos>li', c).filter(li => !foraMin(li));
   return { total: lis.length, feitos: lis.filter(l => estado.passos[l.dataset.id]).length };
 }
 
@@ -2313,7 +2587,7 @@ function atualizaProgresso() {
   let T = 0, F = 0;
   caps.forEach(c => {
     const { total, feitos } = contagem(c);
-    T += total; F += feitos;
+    if (!(GLOB.min && c.dataset.opcional)) { T += total; F += feitos; }
     const a = $('#lista a[data-cap="' + c.id + '"]');
     $('.c', a).textContent = total ? feitos + '/' + total : '';
     a.classList.toggle('feito', total > 0 && feitos === total);
@@ -2326,7 +2600,7 @@ function atualizaProgresso() {
 
 /* mapa do percurso (página inicial) */
 function proximoCap() {
-  const vis = visiveis().filter(c => c.id !== 'inicio');
+  const vis = visiveis().filter(c => c.id !== 'inicio' && !(GLOB.min && c.dataset.opcional));
   return vis.find(c => { const k = contagem(c); return k.total && k.feitos < k.total; }) || vis[0];
 }
 function desenhaPercurso() {
@@ -2339,7 +2613,7 @@ function desenhaPercurso() {
     const { total, feitos } = contagem(c);
     const fim = total > 0 && feitos === total;
     const cls = (fim ? 'feito' : '') + (c === prox && algum ? ' agora' : '');
-    const est = total ? '<i><span style="width:' + Math.round(feitos / total * 100) + '%"></span></i>' + feitos + '/' + total : 'leitura';
+    const est = GLOB.min && c.dataset.opcional ? '<span class="opcional">opcional no percurso mínimo</span>' : total ? '<i><span style="width:' + Math.round(feitos / total * 100) + '%"></span></i>' + feitos + '/' + total : 'leitura';
     return '<li><a href="#' + c.id + '" class="' + cls.trim() + '"><span class="pt">' + esc(c.dataset.parte) + '</span>'
       + '<span class="cab"><span class="num">' + nomes.indexOf(c.id) + '</span><b>' + esc(c.dataset.titulo) + '</b></span>'
       + '<span class="est">' + est + '</span>' + (cls.includes('agora') ? '<span class="aqui">Continua aqui</span>' : '') + '</a></li>';
@@ -2370,6 +2644,7 @@ function mostra(id, foco) {
 function vai(id) { if (location.hash === '#' + id) mostra(id, true); else location.hash = id; }
 window.addEventListener('hashchange', () => {
   if (location.hash === '#modo-professor') { setProf(true); toast('Modo professor ligado'); location.hash = 'inicio'; return; }
+  if (location.hash === '#percurso-minimo' || location.hash === '#percurso-completo') { setMin(location.hash === '#percurso-minimo', true); location.hash = 'inicio'; return; }
   mostra(location.hash.slice(1), true);
 });
 
@@ -2448,8 +2723,65 @@ $('#filtroErros').addEventListener('input', e => {
   const t = e.target.value.trim().toLowerCase();
   let n = 0;
   $$('#listaErros details').forEach(d => { const v = !t || d.textContent.toLowerCase().includes(t); d.hidden = !v; if (v) n++; });
+  $$('#listaErros .grupo').forEach(g => { g.hidden = !$$('details', g).some(d => !d.hidden); });
   $('#semErros').hidden = n > 0;
 });
+
+
+/* ---------- pontos de verificação ---------- */
+const CPS = $$('.cp').map(el => el.dataset.cp);
+function pintaCp(el) {
+  const ok = !!estado.cp[el.dataset.cp];
+  el.classList.toggle('ok', ok);
+  $('.cpsim', el).textContent = ok ? 'Confirmado' : 'Sim, tenho isto';
+}
+$$('.cp').forEach(el => {
+  pintaCp(el);
+  const aj = $('.cpajuda', el), nao = $('.cpnao', el);
+  $('.cpsim', el).addEventListener('click', () => {
+    estado.cp[el.dataset.cp] = 1; grava(); pintaCp(el);
+    aj.hidden = true; nao.setAttribute('aria-expanded', 'false');
+    toast('Ponto de verificação confirmado');
+  });
+  nao.addEventListener('click', () => {
+    delete estado.cp[el.dataset.cp]; grava(); pintaCp(el);
+    const abre = aj.hidden; aj.hidden = !abre; nao.setAttribute('aria-expanded', abre);
+    if (abre) aj.scrollIntoView({ block: 'nearest' });
+  });
+});
+
+/* ligações para um erro concreto */
+document.addEventListener('click', e => {
+  const a = e.target.closest('a[data-erro]'); if (!a) return;
+  e.preventDefault();
+  const f = $('#filtroErros'); f.value = ''; f.dispatchEvent(new Event('input'));
+  vai('erros');
+  setTimeout(() => {
+    const d = document.getElementById(a.dataset.erro); if (!d) return;
+    $$('#listaErros details.alvo').forEach(x => x.classList.remove('alvo'));
+    d.open = true; d.classList.add('alvo');
+    d.scrollIntoView({ block: 'start' }); $('summary', d).focus({ preventScroll: true });
+  }, 80);
+});
+
+/* ---------- percurso mínimo ---------- */
+const tabsNN = $$('.tabs').filter(t => $(':scope>[role=tablist]>[role=tab].nn', t));
+tabsNN.forEach(t => { const bs = $$(':scope>[role=tablist]>[role=tab]', t), ps = $$(':scope>[role=tabpanel]', t); bs.forEach((b, j) => { if (b.classList.contains('nn')) ps[j].dataset.nn = '1'; }); });
+function setMin(v, aviso) {
+  GLOB.min = !!v; grava();
+  document.body.classList.toggle('minimo', GLOB.min);
+  $$('.ritmo button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.min === (GLOB.min ? '1' : '0'))));
+  let pm = $('#percMin');
+  if (!pm) { pm = document.createElement('span'); pm.className = 'percmin'; pm.id = 'percMin'; pm.textContent = 'Percurso mínimo'; $('#projAtual').append(document.createElement('br'), pm); }
+  pm.hidden = !GLOB.min;
+  if (GLOB.min) {
+    $$('.tniveis').forEach(t => { const b = $(':scope>[role=tablist]>[role=tab]', t); if (b.getAttribute('aria-selected') !== 'true') b.click(); });
+    tabsNN.forEach(t => { const nn = $(':scope>[role=tablist]>[role=tab].nn', t); if (nn.getAttribute('aria-selected') === 'true') $(':scope>[role=tablist]>[role=tab]', t).click(); });
+  }
+  atualizaProgresso();
+  if (aviso) toast(GLOB.min ? 'Percurso mínimo ligado' : 'Percurso completo ligado');
+}
+$$('.ritmo button').forEach(b => b.addEventListener('click', () => setMin(b.dataset.min === '1', true)));
 
 /* modo projeção, menu móvel, reset, teclado */
 const setProj = v => { GLOB.proj = v; document.body.classList.toggle('proj', v); $('#bProj').setAttribute('aria-pressed', v); $('#bProj').textContent = v ? 'Sair da projeção' : 'Modo projeção'; grava(); };
@@ -2684,7 +3016,8 @@ function geraCodigo() {
     v: 1, tm: TEMA, g: ASSIN, n: (estado.nome || '').slice(0, 60), d: agora(),
     p: PASSOS.map((id, i) => estado.passos[id] ? i : -1).filter(i => i >= 0),
     q: QZ.map((z, i) => estado.quiz[z.id] !== undefined ? [i, estado.quiz[z.id]] : null).filter(Boolean),
-    gt: ASSIN_T, t: TAR.map((id, i) => estado.tarefas[id] ? i : -1).filter(i => i >= 0)
+    gt: ASSIN_T, t: TAR.map((id, i) => estado.tarefas[id] ? i : -1).filter(i => i >= 0),
+    c: CPS.filter(id => estado.cp[id]), m: GLOB.min ? 1 : 0
   };
   const json = JSON.stringify(dados);
   return 'EGP1.' + b64(json) + '.' + fnv(json);
@@ -2698,7 +3031,8 @@ function leCodigo(txt) {
   const d = JSON.parse(json);
   const tm = TEMAS[d.tm] ? d.tm : 'escola';
   return { tema: tm, nome: String(d.n || ''), data: String(d.d || ''), outra: d.g !== ASSIN || (d.gt !== undefined && d.gt !== ASSIN_T) || (d.t || []).some(i => !TAR[i]),
-    tarefas: (d.t || []).map(i => TAR[i]).filter(Boolean),
+    tarefas: (d.t || []).map(i => TAR[i]).filter(Boolean), min: d.m === 1, temCp: Array.isArray(d.c),
+    cp: (Array.isArray(d.c) ? d.c : []).filter(id => CPS.includes(id)),
     passos: (d.p || []).map(i => PASSOS[i]).filter(Boolean),
     quiz: (d.q || []).filter(x => QZ[x[0]] && Number.isInteger(x[1])).map(x => [QZ[x[0]].id, x[1]]) };
 }
@@ -2706,6 +3040,7 @@ function aplicaEstado() {
   $$('ol.passos>li').forEach(li => { const on = !!estado.passos[li.dataset.id]; li.classList.toggle('ok', on); $('.chk input', li).checked = on; });
   QZ.forEach(z => z.aplica());
   $$('ul.crit>li').forEach(li => { $('input', li).checked = !!estado.tarefas[li.dataset.id]; });
+  $$('.cp').forEach(pintaCp);
   atualizaTarefas();
   atualizaProgresso();
 }
@@ -2747,6 +3082,7 @@ function importa(txt) {
     d.passos.forEach(id => { if (!estado.passos[id]) { estado.passos[id] = 1; novos++; } });
     d.quiz.forEach(([id, r]) => { if (estado.quiz[id] === undefined) estado.quiz[id] = r; });
     d.tarefas.forEach(id => { estado.tarefas[id] = 1; });
+    d.cp.forEach(id => { estado.cp[id] = 1; });
     if (!estado.nome && d.nome) estado.nome = d.nome;
     grava(); aplicaEstado();
     msg('#pMsgI', 'Importado' + (d.nome ? ' (' + d.nome + ', ' + d.data + ')' : '') + ': ' + novos + ' passos novos.' + (d.outra ? ' Atenção: o código foi criado noutra versão do guia e alguns passos podem não corresponder.' : ''), true);
@@ -2762,7 +3098,7 @@ $('#pMostra').addEventListener('click', () => {
   const out = $('#pResumo'); out.innerHTML = '';
   try {
     const d = leCodigo($('#pVer').value);
-    const fe = new Set(d.passos), qz = new Map(d.quiz), tf = new Set(d.tarefas);
+    const fe = new Set(d.passos), qz = new Map(d.quiz), tf = new Set(d.tarefas), cpf = new Set(d.cp);
     let T = 0, F = 0, QR = 0, QC = 0, TT = 0, TF = 0;
     const linhas = caps.filter(c => !c.dataset.prof).map((c, i) => {
       const ids = $$('ol.passos>li', c).map(li => li.dataset.id);
@@ -2773,17 +3109,18 @@ $('#pMostra').addEventListener('click', () => {
       const cr = $$('ul.crit>li', c).map(li => li.dataset.id), crf = cr.filter(id => tf.has(id)).length;
       TT += cr.length; TF += crf;
       const niv = ['', '2', '3'].map(n => { const ids2 = $$('.tarefa' + (n ? '[data-nivel="' + n + '"]' : ':not([data-nivel])') + ' ul.crit>li', c).map(li => li.dataset.id); return ids2.length ? ids2.filter(id => tf.has(id)).length + '/' + ids2.length : '–'; }).join(' · ');
-      return '<tr><td>' + i + '. ' + esc(c.dataset.titulo) + '</td><td class="num">' + (ids.length ? f + '/' + ids.length : '') + '</td><td class="num">' + (zs.length ? (r.length ? ce.length + '/' + r.length + ' certas' : 'não respondeu') : '') + '</td><td class="num">' + (cr.length ? niv : '') + '</td></tr>';
+      const vc = CPS.includes(c.id) ? (d.temCp ? (cpf.has(c.id) ? 'sim' : 'não') : '?') : '';
+      return '<tr><td>' + i + '. ' + esc(c.dataset.titulo) + '</td><td class="num">' + (ids.length ? f + '/' + ids.length : '') + '</td><td class="num">' + vc + '</td><td class="num">' + (zs.length ? (r.length ? ce.length + '/' + r.length + ' certas' : 'não respondeu') : '') + '</td><td class="num">' + (cr.length ? niv : '') + '</td></tr>';
     }).join('');
-    out.innerHTML = '<p><b>' + esc(d.nome || 'Sem nome') + '</b> · projeto ' + esc(TEMAS[d.tema].nome) + ' · código gerado em ' + esc(d.data) + '<br>Passos: ' + F + '/' + T + ' (' + (T ? Math.round(F / T * 100) : 0) + '%) · Perguntas certas: ' + QC + '/' + QR + ' respondidas (o guia tem ' + QZ.length + ') · Critérios de tarefas: ' + TF + '/' + TT + '</p>'
-      + '<table class="tb"><tr><th>Capítulo</th><th>Passos</th><th>Perguntas</th><th>Tarefas (N1 · N2 · N3)</th></tr>' + linhas + '</table>';
+    out.innerHTML = '<p><b>' + esc(d.nome || 'Sem nome') + '</b> · projeto ' + esc(TEMAS[d.tema].nome) + ' · código gerado em ' + esc(d.data) + '<br>Passos: ' + F + '/' + T + ' (' + (T ? Math.round(F / T * 100) : 0) + '%) · Perguntas certas: ' + QC + '/' + QR + ' respondidas (o guia tem ' + QZ.length + ') · Critérios de tarefas: ' + TF + '/' + TT + (d.temCp ? ' · Pontos de verificação: ' + d.cp.length + '/' + CPS.length : '') + (d.min ? ' · <b>Percurso mínimo</b>' : '') + '</p>'
+      + '<table class="tb"><tr><th>Capítulo</th><th>Passos</th><th>Verificação</th><th>Perguntas</th><th>Tarefas (N1 · N2 · N3)</th></tr>' + linhas + '</table>';
     msg('#pMsgV', d.outra ? 'Atenção: código criado noutra versão do guia. O resumo pode não corresponder.' : '', !d.outra);
   } catch (e) { msg('#pMsgV', e.message, false); }
 });
 $('#pApaga').addEventListener('click', () => { $('#pApagaConf').hidden = false; });
 $('#pApagaNao').addEventListener('click', () => { $('#pApagaConf').hidden = true; });
 $('#pApagaSim').addEventListener('click', () => {
-  estado.passos = {}; estado.quiz = {}; estado.tarefas = {}; grava(); aplicaEstado();
+  estado.passos = {}; estado.quiz = {}; estado.tarefas = {}; estado.cp = {}; grava(); aplicaEstado();
   $('#pApagaConf').hidden = true; msg('#pMsgA', 'Progresso apagado neste computador.', true);
 });
 document.addEventListener('keydown', e => {
@@ -2797,6 +3134,8 @@ document.addEventListener('keydown', e => {
 });
 
 setProj(!!GLOB.proj);
+if (location.hash === '#percurso-minimo' || location.hash === '#percurso-completo') { GLOB.min = location.hash === '#percurso-minimo'; history.replaceState(null, '', location.pathname + location.search + '#inicio'); }
+setMin(GLOB.min, false);
 if (location.hash === '#modo-professor') { GLOB.prof = true; history.replaceState(null, '', location.pathname + location.search + '#inicio'); }
 setProf(!!GLOB.prof);
 atualizaProgresso();
